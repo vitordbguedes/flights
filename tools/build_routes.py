@@ -30,6 +30,7 @@ SHA256 = {
     "mercado_mes.parquet": "9b7f0f81a52940d7a215fbbba2606268460266394670345f39087a682cd6b086",
     "dim_mercado.parquet": "d61cdeb1ac0936f136d3ab30f0b2230171af7fb1f67dae52d3a5e9b0642c504e",
     "dim_aeroporto.parquet": "02625bd368c5df3819769c5eba8bb6133014249768a687704415543b7883c6f9",
+    "validacao.parquet": "c394efcda8c6a54c8d86359cc9a0d3a316806871939e144ae881e9c659cec0fd",
 }
 
 # Cidades com mais de um aeroporto usam o código metropolitano da IATA.
