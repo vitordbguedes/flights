@@ -1,0 +1,48 @@
+{
+ "nota": "Simulador medido com tools/check_market.py. Referências em docs/analise.",
+ "voos": 3000,
+ "linhas": {
+  "changes": {
+   "referencia": 10.6,
+   "simulador": 10.3,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "unique": {
+   "referencia": 7,
+   "simulador": 7.5,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "growth": {
+   "referencia": 2,
+   "simulador": 2.04,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "cross21": {
+   "referencia": "underHalf",
+   "simulador": 48,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "cross14": {
+   "referencia": "overHalf",
+   "simulador": 51,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "cross7": {
+   "referencia": "sixty",
+   "simulador": 58,
+   "fonte": "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf"
+  },
+  "spread": {
+   "referencia": 0.64,
+   "menor": 0.54,
+   "maior": 0.74,
+   "simulador": 0.56,
+   "fonte": "ANAC, via tools/measure_market.py"
+  },
+  "monthly": {
+   "referencia": 0.12,
+   "simulador": 0.12,
+   "fonte": "ANAC, via tools/measure_market.py"
+  }
+ }
+}

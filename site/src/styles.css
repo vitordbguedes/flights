@@ -1242,6 +1242,10 @@ th {
   margin-top: 32px;
 }
 
+.handoff > * {
+  min-width: 0;
+}
+
 .handoff > div {
   grid-column: 1 / span 5;
 }
@@ -1451,12 +1455,31 @@ th {
     font-size: 11.5px;
   }
 
-  /* O dia sobe para o canto do quadro e deixa a linha de baixo só para o preço. */
+  /* O dia ganha uma faixa própria em cima e deixa a linha de baixo só para o preço. */
+  .week {
+    padding-top: 13px;
+  }
+
+  .week-plot {
+    border-top: 0;
+  }
+
+  .week::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 42px;
+    border-top: 1px solid var(--hair);
+  }
+
+  .target-handle {
+    margin-top: 13px;
+  }
+
   .week-labels i,
   .week-labels [data-under="true"] i {
     position: absolute;
     min-width: 0;
-    transform: translateY(calc(-1 * var(--week-height) - 1px));
+    transform: translateY(calc(-1 * var(--week-height) - 14px));
     font-size: 11px;
     font-weight: 400;
     color: var(--ink-soft);
@@ -1557,5 +1580,255 @@ th {
 @media (pointer: coarse) {
   .week-target {
     pointer-events: none;
+  }
+}
+
+/* Análise */
+
+.part {
+  row-gap: 0;
+}
+
+.subpart {
+  margin-top: 36px;
+}
+
+.subpart .lead {
+  margin-top: 4px;
+}
+
+.wide-table {
+  margin-top: 24px;
+}
+
+.data {
+  font-size: 14px;
+}
+
+.data th,
+.data td {
+  padding: 8px 0 8px 20px;
+  border-bottom: 1px solid var(--hair);
+  text-align: right;
+}
+
+.data tbody th {
+  padding-left: 0;
+  text-align: left;
+}
+
+.data thead th,
+.data thead td {
+  border-bottom-color: var(--ink);
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.data thead th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+
+.data small {
+  color: var(--ink-soft);
+}
+
+.data td[data-policy="versao_2"],
+.data thead th[data-policy="versao_2"] {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.params {
+  margin-top: 26px;
+  font-size: 14px;
+}
+
+.params ul {
+  list-style: none;
+}
+
+.params li,
+.params-axis {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) 4em;
+  gap: 0 20px;
+  align-items: center;
+}
+
+.params li {
+  min-height: 30px;
+  border-bottom: 1px solid var(--hair);
+}
+
+.params li > :last-child {
+  text-align: right;
+}
+
+.params-axis {
+  height: 24px;
+  border-bottom: 1px solid var(--ink);
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.params-axis span {
+  position: relative;
+  height: 100%;
+}
+
+.params i {
+  position: absolute;
+  font-style: normal;
+}
+
+.params-axis i {
+  transform: translateX(-50%);
+}
+
+.params-plot {
+  position: relative;
+  align-self: stretch;
+}
+
+.params .params-zero {
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--ink);
+}
+
+.params .params-range {
+  top: calc(50% - 1px);
+  height: 2px;
+  background: var(--ink-faint);
+}
+
+.params .params-dot {
+  top: calc(50% - 4.5px);
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border: 2px solid var(--ink-soft);
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.params [data-worse="true"] {
+  font-weight: 700;
+}
+
+.params [data-worse="true"] .params-dot {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.params [data-worse="true"] .params-range {
+  background: var(--ink);
+}
+
+.params figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.params figcaption strong {
+  margin-right: 8px;
+  padding: 1px 6px;
+  border: 1px solid var(--ink-soft);
+  font-weight: 400;
+}
+
+.formula {
+  margin-top: 22px;
+  padding: 12px 16px;
+  background: var(--plate);
+  border: 1px solid var(--ink);
+}
+
+.cadence {
+  margin-top: 40px;
+}
+
+.cadence-bars {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 150px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.cadence-bars span {
+  position: relative;
+  flex: 1;
+  background: var(--ink-faint);
+}
+
+.cadence-bars [data-count]::before {
+  content: attr(data-count);
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 12.5px;
+}
+
+.cadence-bars b {
+  position: absolute;
+  top: -26px;
+  bottom: 0;
+  padding-left: 7px;
+  border-left: 1.5px dashed var(--ink);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.cadence-axis {
+  position: relative;
+  height: 20px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+}
+
+.cadence-axis span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.cadence figcaption {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 720px) {
+  .params li,
+  .params-axis {
+    grid-template-columns: minmax(0, 1fr) 4em;
+    gap: 0 12px;
+  }
+
+  .params li {
+    padding: 8px 0;
+  }
+
+  .params li > :last-child {
+    grid-area: 1 / 2;
+  }
+
+  .params-plot,
+  .params-axis span:nth-child(2) {
+    grid-column: 1 / -1;
+    min-height: 18px;
+  }
+
+  .params-axis span:not(:nth-child(2)) {
+    display: none;
+  }
+
+  .data {
+    min-width: 560px;
   }
 }
