@@ -1,0 +1,22 @@
+.venv/
+.cache/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+node_modules/
+site/dist/
+site/.vite/
+site/test-results/
+site/playwright-report/
+
+# Chaves e estado da vigia pessoal nunca entram no repositório.
+.env
+.env.*
+state/
+config/pessoal*.toml
