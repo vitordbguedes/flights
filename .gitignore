@@ -11,6 +11,7 @@ htmlcov/
 
 node_modules/
 site/dist/
+site/.ssr/
 site/.vite/
 site/test-results/
 site/playwright-report/
