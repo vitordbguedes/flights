@@ -1,0 +1,4220 @@
+[
+ {
+  "name": "sem falha",
+  "seed": "flights",
+  "start": "2026-09-01T12:17:00Z",
+  "watch": {
+   "id": "caso",
+   "origin": "SAO",
+   "destination": "REC",
+   "originName": "",
+   "destinationName": "",
+   "departFrom": "2026-10-20",
+   "departTo": "2026-11-30",
+   "stayDays": 7,
+   "buyBy": "2026-09-30",
+   "target": 700,
+   "ceiling": 1000,
+   "bags": 1,
+   "seatFee": 0,
+   "pointsCredit": {},
+   "airlines": [],
+   "weekdays": [],
+   "maxStops": null,
+   "lang": "pt"
+  },
+  "outages": [],
+  "steps": [
+   {
+    "at": "2026-09-01T12:17:00Z",
+    "turn": "first",
+    "used": 3,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-01T12:17:00Z",
+     "outcome": "alert",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-01T22:17:00Z",
+    "turn": "due",
+    "used": 6,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-01T22:17:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-02T03:41:00Z",
+    "turn": "due",
+    "used": 9,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T03:41:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-02T09:53:00Z",
+    "turn": "due",
+    "used": 12,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T09:53:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-02T18:41:00Z",
+    "turn": "due",
+    "used": 15,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T18:41:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-03T02:29:00Z",
+    "turn": "due",
+    "used": 18,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T02:29:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-03T08:53:00Z",
+    "turn": "due",
+    "used": 21,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T08:53:00Z",
+     "outcome": "silence",
+     "bound": 658,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-04T08:11:00Z",
+    "turn": "due",
+    "used": 24,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T08:11:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-04T16:53:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T16:53:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-04T23:29:00Z",
+    "turn": "due",
+    "used": 30,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T23:29:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-05T04:11:00Z",
+    "turn": "due",
+    "used": 33,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T04:11:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-05T09:35:00Z",
+    "turn": "due",
+    "used": 36,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T09:35:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-05T17:11:00Z",
+    "turn": "due",
+    "used": 39,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T17:11:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-05T21:53:00Z",
+    "turn": "due",
+    "used": 42,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T21:53:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-06T03:35:00Z",
+    "turn": "due",
+    "used": 45,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T03:35:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 684,
+     "fare": 404,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "airline": "LA",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-06T15:11:00Z",
+    "turn": "due",
+    "used": 47,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T15:11:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 697,
+     "fare": 347,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-07T00:23:00Z",
+    "turn": "due",
+    "used": 49,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T00:23:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 697,
+     "fare": 347,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-07T10:47:00Z",
+    "turn": "due",
+    "used": 51,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T10:47:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 697,
+     "fare": 347,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-07T15:29:00Z",
+    "turn": "due",
+    "used": 53,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T15:29:00Z",
+     "outcome": "silence",
+     "bound": 607,
+     "total": 697,
+     "fare": 347,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-07T21:47:00Z",
+    "turn": "due",
+    "used": 54,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T21:47:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T07:17:00Z",
+    "turn": "due",
+    "used": 55,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T07:17:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T15:59:00Z",
+    "turn": "due",
+    "used": 56,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T15:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T22:29:00Z",
+    "turn": "due",
+    "used": 57,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T22:29:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T04:53:00Z",
+    "turn": "due",
+    "used": 58,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T04:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T11:35:00Z",
+    "turn": "due",
+    "used": 59,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T11:35:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T21:47:00Z",
+    "turn": "due",
+    "used": 60,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T21:47:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T06:41:00Z",
+    "turn": "due",
+    "used": 61,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T06:41:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T13:05:00Z",
+    "turn": "due",
+    "used": 62,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T13:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T05:53:00Z",
+    "turn": "due",
+    "used": 63,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T05:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T15:23:00Z",
+    "turn": "due",
+    "used": 64,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T15:23:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T23:23:00Z",
+    "turn": "due",
+    "used": 65,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T23:23:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T06:53:00Z",
+    "turn": "due",
+    "used": 66,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T06:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T17:41:00Z",
+    "turn": "due",
+    "used": 67,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T17:41:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T21:47:00Z",
+    "turn": "due",
+    "used": 68,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T21:47:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T03:23:00Z",
+    "turn": "due",
+    "used": 69,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T03:23:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T12:05:00Z",
+    "turn": "due",
+    "used": 70,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T12:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T14:59:00Z",
+    "turn": "due",
+    "used": 71,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T14:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T03:05:00Z",
+    "turn": "due",
+    "used": 72,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T03:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T09:23:00Z",
+    "turn": "due",
+    "used": 73,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T09:23:00Z",
+     "outcome": "silence",
+     "bound": 846,
+     "fare": 586,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T16:59:00Z",
+    "turn": "due",
+    "used": 74,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T16:59:00Z",
+     "outcome": "silence",
+     "bound": 846,
+     "fare": 586,
+     "depart": "2026-11-30",
+     "comeback": "2026-12-07",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T21:11:00Z",
+    "turn": "due",
+    "used": 75,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T21:11:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-15T05:53:00Z",
+    "turn": "due",
+    "used": 76,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T05:53:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T05:11:00Z",
+    "turn": "due",
+    "used": 77,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T05:11:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T10:53:00Z",
+    "turn": "due",
+    "used": 78,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T10:53:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T16:23:00Z",
+    "turn": "due",
+    "used": 79,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T16:23:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T23:53:00Z",
+    "turn": "due",
+    "used": 80,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T23:53:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T05:29:00Z",
+    "turn": "due",
+    "used": 81,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T05:29:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T17:35:00Z",
+    "turn": "due",
+    "used": 82,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T17:35:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T22:29:00Z",
+    "turn": "due",
+    "used": 83,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T22:29:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-18T04:11:00Z",
+    "turn": "due",
+    "used": 84,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T04:11:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-18T09:47:00Z",
+    "turn": "due",
+    "used": 85,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T09:47:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-18T23:59:00Z",
+    "turn": "due",
+    "used": 86,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T23:59:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T09:47:00Z",
+    "turn": "due",
+    "used": 87,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T09:47:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T19:05:00Z",
+    "turn": "due",
+    "used": 88,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T19:05:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T23:47:00Z",
+    "turn": "due",
+    "used": 89,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T23:47:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T07:23:00Z",
+    "turn": "due",
+    "used": 90,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T07:23:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T12:53:00Z",
+    "turn": "due",
+    "used": 91,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T12:53:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T22:23:00Z",
+    "turn": "due",
+    "used": 92,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T22:23:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T03:53:00Z",
+    "turn": "due",
+    "used": 93,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T03:53:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T19:59:00Z",
+    "turn": "due",
+    "used": 94,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T19:59:00Z",
+     "outcome": "silence",
+     "bound": 858,
+     "fare": 598,
+     "depart": "2026-11-12",
+     "comeback": "2026-11-19",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T06:11:00Z",
+    "turn": "due",
+    "used": 95,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T06:11:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T15:59:00Z",
+    "turn": "due",
+    "used": 96,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T15:59:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T13:23:00Z",
+    "turn": "due",
+    "used": 97,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T13:23:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T04:17:00Z",
+    "turn": "due",
+    "used": 98,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T04:17:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T13:05:00Z",
+    "turn": "due",
+    "used": 99,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T13:05:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T23:53:00Z",
+    "turn": "due",
+    "used": 100,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T23:53:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T05:35:00Z",
+    "turn": "due",
+    "used": 101,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T05:35:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T11:11:00Z",
+    "turn": "due",
+    "used": 102,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T11:11:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T03:59:00Z",
+    "turn": "due",
+    "used": 103,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T03:59:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T10:23:00Z",
+    "turn": "due",
+    "used": 104,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T10:23:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T18:41:00Z",
+    "turn": "due",
+    "used": 105,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T18:41:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T04:41:00Z",
+    "turn": "due",
+    "used": 106,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T04:41:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T08:05:00Z",
+    "turn": "due",
+    "used": 107,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T08:05:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T19:59:00Z",
+    "turn": "due",
+    "used": 108,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T19:59:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-28T19:17:00Z",
+    "turn": "due",
+    "used": 110,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-28T19:17:00Z",
+     "outcome": "alert",
+     "bound": 853,
+     "total": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "airline": "G3",
+     "kind": "deadline",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-29T01:53:00Z",
+    "turn": "due",
+    "used": 111,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T01:53:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T11:05:00Z",
+    "turn": "due",
+    "used": 112,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T11:05:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T03:53:00Z",
+    "turn": "due",
+    "used": 113,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T03:53:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T10:53:00Z",
+    "turn": "due",
+    "used": 114,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T10:53:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T19:41:00Z",
+    "turn": "due",
+    "used": 115,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T19:41:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T23:47:00Z",
+    "turn": "due",
+    "used": 116,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T23:47:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-11-24",
+     "comeback": "2026-12-01",
+     "kind": "deadline",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   }
+  ]
+ },
+ {
+  "name": "com a fonte fora do ar por três dias",
+  "seed": "flights-2",
+  "start": "2026-09-01T12:17:00Z",
+  "watch": {
+   "id": "caso",
+   "origin": "SAO",
+   "destination": "REC",
+   "originName": "",
+   "destinationName": "",
+   "departFrom": "2026-10-20",
+   "departTo": "2026-11-30",
+   "stayDays": 7,
+   "buyBy": "2026-09-30",
+   "target": 700,
+   "ceiling": 1000,
+   "bags": 1,
+   "seatFee": 0,
+   "pointsCredit": {},
+   "airlines": [],
+   "weekdays": [],
+   "maxStops": null,
+   "lang": "pt"
+  },
+  "outages": [
+   [
+    "2026-09-10T12:17:00Z",
+    "2026-09-13T12:17:00Z"
+   ]
+  ],
+  "steps": [
+   {
+    "at": "2026-09-01T12:17:00Z",
+    "turn": "first",
+    "used": 1,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-01T12:17:00Z",
+     "outcome": "silence",
+     "bound": 701,
+     "fare": 441,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-02T09:41:00Z",
+    "turn": "due",
+    "used": 2,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T09:41:00Z",
+     "outcome": "silence",
+     "bound": 701,
+     "fare": 441,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-03T11:53:00Z",
+    "turn": "due",
+    "used": 3,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T11:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-03T18:29:00Z",
+    "turn": "due",
+    "used": 4,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T18:29:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T01:41:00Z",
+    "turn": "due",
+    "used": 5,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T01:41:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T05:59:00Z",
+    "turn": "due",
+    "used": 6,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T05:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T12:29:00Z",
+    "turn": "due",
+    "used": 7,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T12:29:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T21:59:00Z",
+    "turn": "due",
+    "used": 8,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T21:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-05T03:35:00Z",
+    "turn": "due",
+    "used": 9,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T03:35:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-05T09:53:00Z",
+    "turn": "due",
+    "used": 10,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T09:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-05T16:53:00Z",
+    "turn": "due",
+    "used": 11,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T16:53:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-05T21:05:00Z",
+    "turn": "due",
+    "used": 12,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T21:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T04:05:00Z",
+    "turn": "due",
+    "used": 13,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T04:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T08:23:00Z",
+    "turn": "due",
+    "used": 14,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T08:23:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T13:17:00Z",
+    "turn": "due",
+    "used": 15,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T13:17:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T21:05:00Z",
+    "turn": "due",
+    "used": 16,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T21:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-07T06:23:00Z",
+    "turn": "due",
+    "used": 17,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T06:23:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-07T11:17:00Z",
+    "turn": "due",
+    "used": 18,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T11:17:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-07T19:59:00Z",
+    "turn": "due",
+    "used": 19,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T19:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T06:47:00Z",
+    "turn": "due",
+    "used": 20,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T06:47:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T10:59:00Z",
+    "turn": "due",
+    "used": 21,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T10:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T15:11:00Z",
+    "turn": "due",
+    "used": 22,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T15:11:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T00:17:00Z",
+    "turn": "due",
+    "used": 23,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T00:17:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T05:59:00Z",
+    "turn": "due",
+    "used": 24,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T05:59:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T15:05:00Z",
+    "turn": "due",
+    "used": 25,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T15:05:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T01:29:00Z",
+    "turn": "due",
+    "used": 26,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T01:29:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T08:41:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T08:41:00Z",
+     "outcome": "silence",
+     "bound": 824,
+     "fare": 564,
+     "depart": "2026-10-29",
+     "comeback": "2026-11-05",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T17:29:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T17:29:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-11T00:29:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T00:29:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-11T13:11:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-11T13:11:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-11T21:53:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T21:53:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-12T13:59:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T13:59:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-12T18:11:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T18:11:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-13T02:11:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T02:11:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-13T08:29:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T08:29:00Z",
+     "outcome": "blind",
+     "stoppedBy": "reading",
+     "cause": "network",
+     "searches": 0
+    }
+   },
+   {
+    "at": "2026-09-13T14:11:00Z",
+    "turn": "due",
+    "used": 30,
+    "messages": 2,
+    "reading": {
+     "at": "2026-09-13T14:11:00Z",
+     "outcome": "alert",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-13T22:11:00Z",
+    "turn": "due",
+    "used": 33,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T22:11:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-14T09:53:00Z",
+    "turn": "due",
+    "used": 36,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T09:53:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-14T19:23:00Z",
+    "turn": "due",
+    "used": 39,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T19:23:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-15T01:35:00Z",
+    "turn": "due",
+    "used": 42,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T01:35:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-15T05:47:00Z",
+    "turn": "due",
+    "used": 45,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T05:47:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-15T12:35:00Z",
+    "turn": "due",
+    "used": 48,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T12:35:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-16T00:11:00Z",
+    "turn": "due",
+    "used": 51,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T00:11:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-16T21:35:00Z",
+    "turn": "due",
+    "used": 54,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T21:35:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-17T01:47:00Z",
+    "turn": "due",
+    "used": 57,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T01:47:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-17T05:41:00Z",
+    "turn": "due",
+    "used": 60,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T05:41:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-17T17:23:00Z",
+    "turn": "due",
+    "used": 63,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T17:23:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-18T08:29:00Z",
+    "turn": "due",
+    "used": 66,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T08:29:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-18T15:41:00Z",
+    "turn": "due",
+    "used": 69,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T15:41:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-19T17:53:00Z",
+    "turn": "due",
+    "used": 72,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T17:53:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-20T00:05:00Z",
+    "turn": "due",
+    "used": 75,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T00:05:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-20T08:05:00Z",
+    "turn": "due",
+    "used": 78,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T08:05:00Z",
+     "outcome": "silence",
+     "bound": 599,
+     "total": 689,
+     "fare": 339,
+     "depart": "2026-11-17",
+     "comeback": "2026-11-24",
+     "airline": "AD",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-20T14:29:00Z",
+    "turn": "due",
+    "used": 81,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-20T14:29:00Z",
+     "outcome": "alert",
+     "bound": 640,
+     "total": 644,
+     "fare": 384,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "airline": "G3",
+     "kind": "target",
+     "searches": 3
+    }
+   },
+   {
+    "at": "2026-09-21T03:59:00Z",
+    "turn": "due",
+    "used": 82,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T03:59:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T11:47:00Z",
+    "turn": "due",
+    "used": 83,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T11:47:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T20:29:00Z",
+    "turn": "due",
+    "used": 84,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T20:29:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T23:53:00Z",
+    "turn": "due",
+    "used": 85,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T23:53:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T06:47:00Z",
+    "turn": "due",
+    "used": 86,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T06:47:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T13:17:00Z",
+    "turn": "due",
+    "used": 87,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T13:17:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T23:17:00Z",
+    "turn": "due",
+    "used": 88,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T23:17:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T08:47:00Z",
+    "turn": "due",
+    "used": 89,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T08:47:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T17:53:00Z",
+    "turn": "due",
+    "used": 90,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T17:53:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T22:05:00Z",
+    "turn": "due",
+    "used": 91,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T22:05:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T04:23:00Z",
+    "turn": "due",
+    "used": 92,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T04:23:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T12:23:00Z",
+    "turn": "due",
+    "used": 93,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T12:23:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T16:35:00Z",
+    "turn": "due",
+    "used": 94,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T16:35:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T06:53:00Z",
+    "turn": "due",
+    "used": 95,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T06:53:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T23:41:00Z",
+    "turn": "due",
+    "used": 96,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T23:41:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T03:59:00Z",
+    "turn": "due",
+    "used": 97,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T03:59:00Z",
+     "outcome": "silence",
+     "bound": 640,
+     "fare": 380,
+     "depart": "2026-11-25",
+     "comeback": "2026-12-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T08:17:00Z",
+    "turn": "due",
+    "used": 98,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T08:17:00Z",
+     "outcome": "silence",
+     "bound": 740,
+     "fare": 480,
+     "depart": "2026-11-04",
+     "comeback": "2026-11-11",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T16:59:00Z",
+    "turn": "due",
+    "used": 99,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T16:59:00Z",
+     "outcome": "silence",
+     "bound": 740,
+     "fare": 480,
+     "depart": "2026-11-04",
+     "comeback": "2026-11-11",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T09:47:00Z",
+    "turn": "due",
+    "used": 100,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T09:47:00Z",
+     "outcome": "silence",
+     "bound": 853,
+     "fare": 593,
+     "depart": "2026-10-24",
+     "comeback": "2026-10-31",
+     "stoppedBy": "reason",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T16:29:00Z",
+    "turn": "due",
+    "used": 101,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T16:29:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T20:35:00Z",
+    "turn": "due",
+    "used": 102,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T20:35:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-28T11:41:00Z",
+    "turn": "due",
+    "used": 103,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-28T11:41:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-28T19:41:00Z",
+    "turn": "due",
+    "used": 104,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-28T19:41:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T07:23:00Z",
+    "turn": "due",
+    "used": 105,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T07:23:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T11:23:00Z",
+    "turn": "due",
+    "used": 106,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T11:23:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T17:05:00Z",
+    "turn": "due",
+    "used": 107,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T17:05:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T23:53:00Z",
+    "turn": "due",
+    "used": 108,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T23:53:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T06:05:00Z",
+    "turn": "due",
+    "used": 109,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T06:05:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T11:47:00Z",
+    "turn": "due",
+    "used": 110,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T11:47:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T16:05:00Z",
+    "turn": "due",
+    "used": 111,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T16:05:00Z",
+     "outcome": "silence",
+     "bound": 697,
+     "fare": 437,
+     "depart": "2026-10-26",
+     "comeback": "2026-11-02",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   }
+  ]
+ },
+ {
+  "name": "só ida, sem mala, meta difícil",
+  "seed": "flights-3",
+  "start": "2026-09-01T12:17:00Z",
+  "watch": {
+   "id": "caso",
+   "origin": "SAO",
+   "destination": "REC",
+   "originName": "",
+   "destinationName": "",
+   "departFrom": "2026-10-20",
+   "departTo": "2026-11-30",
+   "stayDays": null,
+   "buyBy": "2026-09-30",
+   "target": 180,
+   "ceiling": 420,
+   "bags": 0,
+   "seatFee": 0,
+   "pointsCredit": {},
+   "airlines": [],
+   "weekdays": [],
+   "maxStops": null,
+   "lang": "pt"
+  },
+  "outages": [],
+  "steps": [
+   {
+    "at": "2026-09-01T12:17:00Z",
+    "turn": "first",
+    "used": 2,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-01T12:17:00Z",
+     "outcome": "alert",
+     "bound": 176,
+     "total": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "airline": "LA",
+     "kind": "target",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-01T15:41:00Z",
+    "turn": "due",
+    "used": 3,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-01T15:41:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-01T21:05:00Z",
+    "turn": "due",
+    "used": 4,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-01T21:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-01T23:59:00Z",
+    "turn": "wait",
+    "used": 4,
+    "messages": 0,
+    "reading": null
+   },
+   {
+    "at": "2026-09-02T04:05:00Z",
+    "turn": "due",
+    "used": 5,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T04:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-02T08:59:00Z",
+    "turn": "due",
+    "used": 6,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T08:59:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-02T15:47:00Z",
+    "turn": "due",
+    "used": 7,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T15:47:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-02T21:29:00Z",
+    "turn": "due",
+    "used": 8,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-02T21:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-03T03:05:00Z",
+    "turn": "due",
+    "used": 9,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T03:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-03T10:05:00Z",
+    "turn": "due",
+    "used": 10,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-03T10:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T03:23:00Z",
+    "turn": "due",
+    "used": 11,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T03:23:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T07:35:00Z",
+    "turn": "due",
+    "used": 12,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T07:35:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T11:53:00Z",
+    "turn": "due",
+    "used": 13,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T11:53:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-04T18:17:00Z",
+    "turn": "due",
+    "used": 14,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-04T18:17:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-05T20:29:00Z",
+    "turn": "due",
+    "used": 15,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-05T20:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T02:53:00Z",
+    "turn": "due",
+    "used": 16,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T02:53:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T09:11:00Z",
+    "turn": "due",
+    "used": 17,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T09:11:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T15:41:00Z",
+    "turn": "due",
+    "used": 18,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T15:41:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-06T23:17:00Z",
+    "turn": "due",
+    "used": 19,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-06T23:17:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-07T09:29:00Z",
+    "turn": "due",
+    "used": 20,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T09:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-07T23:05:00Z",
+    "turn": "due",
+    "used": 21,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-07T23:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T03:17:00Z",
+    "turn": "due",
+    "used": 22,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T03:17:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T12:35:00Z",
+    "turn": "due",
+    "used": 23,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T12:35:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T19:17:00Z",
+    "turn": "due",
+    "used": 24,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T19:17:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-08T23:29:00Z",
+    "turn": "due",
+    "used": 25,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-08T23:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-09T13:05:00Z",
+    "turn": "due",
+    "used": 26,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-09T13:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T03:59:00Z",
+    "turn": "due",
+    "used": 27,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T03:59:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T08:11:00Z",
+    "turn": "due",
+    "used": 28,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T08:11:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T16:29:00Z",
+    "turn": "due",
+    "used": 29,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T16:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-10T23:35:00Z",
+    "turn": "due",
+    "used": 30,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-10T23:35:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T08:17:00Z",
+    "turn": "due",
+    "used": 31,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T08:17:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T17:05:00Z",
+    "turn": "due",
+    "used": 32,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T17:05:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-11T23:29:00Z",
+    "turn": "due",
+    "used": 33,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-11T23:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T03:41:00Z",
+    "turn": "due",
+    "used": 34,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T03:41:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T10:29:00Z",
+    "turn": "due",
+    "used": 35,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T10:29:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T14:41:00Z",
+    "turn": "due",
+    "used": 36,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T14:41:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-12T18:41:00Z",
+    "turn": "due",
+    "used": 37,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-12T18:41:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T00:23:00Z",
+    "turn": "due",
+    "used": 38,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T00:23:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T10:47:00Z",
+    "turn": "due",
+    "used": 39,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T10:47:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-13T17:23:00Z",
+    "turn": "due",
+    "used": 40,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-13T17:23:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T02:53:00Z",
+    "turn": "due",
+    "used": 41,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T02:53:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-14T15:35:00Z",
+    "turn": "due",
+    "used": 42,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-14T15:35:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-15T01:23:00Z",
+    "turn": "due",
+    "used": 43,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T01:23:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-15T12:11:00Z",
+    "turn": "due",
+    "used": 44,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T12:11:00Z",
+     "outcome": "silence",
+     "bound": 176,
+     "fare": 176,
+     "depart": "2026-10-27",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-15T20:59:00Z",
+    "turn": "due",
+    "used": 45,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-15T20:59:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T04:23:00Z",
+    "turn": "due",
+    "used": 46,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T04:23:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-16T11:59:00Z",
+    "turn": "due",
+    "used": 48,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-16T11:59:00Z",
+     "outcome": "alert",
+     "bound": 156,
+     "total": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "airline": "AD",
+     "kind": "target",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-16T22:23:00Z",
+    "turn": "due",
+    "used": 49,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-16T22:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T01:17:00Z",
+    "turn": "due",
+    "used": 50,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T01:17:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T06:53:00Z",
+    "turn": "due",
+    "used": 51,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T06:53:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T13:59:00Z",
+    "turn": "due",
+    "used": 52,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T13:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-17T19:41:00Z",
+    "turn": "due",
+    "used": 53,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-17T19:41:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-18T06:29:00Z",
+    "turn": "due",
+    "used": 54,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T06:29:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-18T13:41:00Z",
+    "turn": "due",
+    "used": 55,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-18T13:41:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T00:29:00Z",
+    "turn": "due",
+    "used": 56,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T00:29:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T04:23:00Z",
+    "turn": "due",
+    "used": 57,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T04:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-19T21:41:00Z",
+    "turn": "due",
+    "used": 58,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-19T21:41:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T04:23:00Z",
+    "turn": "due",
+    "used": 59,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T04:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T11:59:00Z",
+    "turn": "due",
+    "used": 60,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T11:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-20T16:05:00Z",
+    "turn": "due",
+    "used": 61,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-20T16:05:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T01:35:00Z",
+    "turn": "due",
+    "used": 62,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T01:35:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T06:29:00Z",
+    "turn": "due",
+    "used": 63,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T06:29:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T09:53:00Z",
+    "turn": "due",
+    "used": 64,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T09:53:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-21T15:29:00Z",
+    "turn": "due",
+    "used": 65,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-21T15:29:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T00:47:00Z",
+    "turn": "due",
+    "used": 66,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T00:47:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T07:29:00Z",
+    "turn": "due",
+    "used": 67,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T07:29:00Z",
+     "outcome": "silence",
+     "bound": 173,
+     "fare": 173,
+     "depart": "2026-11-17",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-22T16:23:00Z",
+    "turn": "due",
+    "used": 69,
+    "messages": 1,
+    "reading": {
+     "at": "2026-09-22T16:23:00Z",
+     "outcome": "alert",
+     "bound": 156,
+     "total": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "airline": "AD",
+     "kind": "target",
+     "searches": 2
+    }
+   },
+   {
+    "at": "2026-09-22T23:05:00Z",
+    "turn": "due",
+    "used": 70,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-22T23:05:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T06:53:00Z",
+    "turn": "due",
+    "used": 71,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T06:53:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T16:59:00Z",
+    "turn": "due",
+    "used": 72,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T16:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-23T20:59:00Z",
+    "turn": "due",
+    "used": 73,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-23T20:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T00:59:00Z",
+    "turn": "due",
+    "used": 74,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T00:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-24T16:05:00Z",
+    "turn": "due",
+    "used": 75,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-24T16:05:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T05:41:00Z",
+    "turn": "due",
+    "used": 76,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T05:41:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T10:35:00Z",
+    "turn": "due",
+    "used": 77,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T10:35:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-25T15:29:00Z",
+    "turn": "due",
+    "used": 78,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-25T15:29:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T00:59:00Z",
+    "turn": "due",
+    "used": 79,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T00:59:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T09:17:00Z",
+    "turn": "due",
+    "used": 80,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T09:17:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-26T19:05:00Z",
+    "turn": "due",
+    "used": 81,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-26T19:05:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T08:41:00Z",
+    "turn": "due",
+    "used": 82,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T08:41:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-27T12:05:00Z",
+    "turn": "due",
+    "used": 83,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-27T12:05:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-28T05:23:00Z",
+    "turn": "due",
+    "used": 84,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-28T05:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-28T10:47:00Z",
+    "turn": "due",
+    "used": 85,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-28T10:47:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T00:23:00Z",
+    "turn": "due",
+    "used": 86,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T00:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-29T12:05:00Z",
+    "turn": "due",
+    "used": 87,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-29T12:05:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T11:23:00Z",
+    "turn": "due",
+    "used": 88,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T11:23:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   },
+   {
+    "at": "2026-09-30T18:11:00Z",
+    "turn": "due",
+    "used": 89,
+    "messages": 0,
+    "reading": {
+     "at": "2026-09-30T18:11:00Z",
+     "outcome": "silence",
+     "bound": 156,
+     "fare": 156,
+     "depart": "2026-10-22",
+     "kind": "target",
+     "stoppedBy": "novelty",
+     "searches": 1
+    }
+   }
+  ]
+ }
+]

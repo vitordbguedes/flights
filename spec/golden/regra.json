@@ -1,0 +1,941 @@
+[
+ {
+  "name": "na meta",
+  "situation": {
+   "total": 690,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 690,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 690,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 690,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 690,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "sem leitura",
+  "situation": {
+   "total": null,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "blind",
+   "kind": null,
+   "gates": [
+    {
+     "id": "reading",
+     "passed": false,
+     "value": null,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "reading",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "limite da varredura pede detalhe",
+  "situation": {
+   "total": 690,
+   "exact": false,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 690,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 690,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 690,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": null,
+     "value": 690,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": true
+  }
+ },
+ {
+  "name": "acima da meta",
+  "situation": {
+   "total": 820,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": null,
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 820,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": false,
+     "value": 820,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "reason",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "acima do teto",
+  "situation": {
+   "total": 1200,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": null,
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 1200,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": false,
+     "value": 1200,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": false,
+     "value": 1200,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 1200,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "ceiling",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "mesmo preço do último aviso",
+  "situation": {
+   "total": 690,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 690,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 690,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 690,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": false,
+     "value": 690,
+     "limit": 679
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 690,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "novelty",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "caiu 3%",
+  "situation": {
+   "total": 679,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 679,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 679,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 679,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": 679,
+     "limit": 679
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 679,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "caiu menos de 3%",
+  "situation": {
+   "total": 680,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 680,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 680,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 680,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": false,
+     "value": 680,
+     "limit": 679
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 680,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "novelty",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "subiu e voltou",
+  "situation": {
+   "total": 695,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 80,
+    "peakSince": 790
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 695,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 695,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 695,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": 695,
+     "limit": 700
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 695,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "subiu e voltou cedo demais",
+  "situation": {
+   "total": 695,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 20,
+    "peakSince": 790
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 695,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 695,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 695,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": false,
+     "value": 695,
+     "limit": 679
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 695,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "novelty",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "baixo para o histórico",
+  "situation": {
+   "total": 820,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [
+    900,
+    910,
+    905,
+    880,
+    890,
+    920,
+    915,
+    900,
+    905,
+    910,
+    895,
+    900
+   ],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "low",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 820,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 820,
+     "limit": 873
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "preço parado",
+  "situation": {
+   "total": 820,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820,
+    820
+   ],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": null,
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 820,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": false,
+     "value": 820,
+     "limit": 795
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "reason",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "histórico curto",
+  "situation": {
+   "total": 820,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [
+    900,
+    910,
+    905,
+    880,
+    890,
+    920,
+    915,
+    900,
+    905,
+    910,
+    895
+   ],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": null,
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 820,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": false,
+     "value": 820,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 820,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "reason",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "primeira vez na meta",
+  "situation": {
+   "total": 699,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 20,
+   "history": [],
+   "lastAlert": {
+    "total": 710,
+    "kind": "low",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "target",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 699,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 699,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 699,
+     "limit": 700
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": 699,
+     "limit": 700
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 699,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "fim do prazo",
+  "situation": {
+   "total": 950,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 2,
+   "history": [],
+   "lastAlert": null,
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "deadline",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": null,
+     "limit": null
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "fim do prazo repetido",
+  "situation": {
+   "total": 950,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 1,
+   "history": [],
+   "lastAlert": {
+    "total": 950,
+    "kind": "deadline",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": true
+  },
+  "decision": {
+   "outcome": "silence",
+   "kind": "deadline",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "novelty",
+     "passed": false,
+     "value": 950,
+     "limit": 921
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    }
+   ],
+   "stoppedBy": "novelty",
+   "needsDetail": false
+  }
+ },
+ {
+  "name": "fim do prazo depois de um aviso melhor",
+  "situation": {
+   "total": 950,
+   "exact": true,
+   "target": 700,
+   "ceiling": 1000,
+   "daysLeft": 1,
+   "history": [],
+   "lastAlert": {
+    "total": 700,
+    "kind": "target",
+    "hoursAgo": 10,
+    "peakSince": 700
+   },
+   "deadlineSent": false
+  },
+  "decision": {
+   "outcome": "alert",
+   "kind": "deadline",
+   "gates": [
+    {
+     "id": "reading",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    },
+    {
+     "id": "ceiling",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "reason",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "novelty",
+     "passed": true,
+     "value": 950,
+     "limit": 1000
+    },
+    {
+     "id": "confirmed",
+     "passed": true,
+     "value": 950,
+     "limit": null
+    }
+   ],
+   "stoppedBy": null,
+   "needsDetail": false
+  }
+ }
+]

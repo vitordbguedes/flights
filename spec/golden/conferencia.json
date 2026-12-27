@@ -1,0 +1,575 @@
+[
+ {
+  "text": "Com mala, a GOL sai por R$ 1.272, R$ 78 abaixo da meta, e ainda faltam 12 dias.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 12,
+    "end": 15,
+    "kind": "airline",
+    "ok": true
+   },
+   {
+    "start": 27,
+    "end": 32,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 37,
+    "end": 39,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 71,
+    "end": 73,
+    "kind": "days",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "Em 23 leituras, esta combinação caiu 9% desde o último aviso, de R$ 1.400.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 3,
+    "end": 5,
+    "kind": "readings",
+    "ok": true
+   },
+   {
+    "start": 37,
+    "end": 38,
+    "kind": "percent",
+    "ok": true
+   },
+   {
+    "start": 68,
+    "end": 73,
+    "kind": "money",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "A volta em 24 de março mantém o total em 1.272 reais.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 11,
+    "end": 13,
+    "kind": "number",
+    "ok": true
+   },
+   {
+    "start": 17,
+    "end": 22,
+    "kind": "month",
+    "ok": true
+   },
+   {
+    "start": 41,
+    "end": 46,
+    "kind": "money",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "Sai por R$ 1.270 com mala.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 11,
+    "end": 16,
+    "kind": "money",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "A economia é de R$ 23.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 19,
+    "end": 21,
+    "kind": "money",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "A LATAM vai subir em abril, corra para Salvador.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 2,
+    "end": 7,
+    "kind": "airline",
+    "ok": false
+   },
+   {
+    "start": 8,
+    "end": 17,
+    "kind": "promise",
+    "ok": false
+   },
+   {
+    "start": 21,
+    "end": 26,
+    "kind": "month",
+    "ok": false
+   },
+   {
+    "start": 28,
+    "end": 33,
+    "kind": "promise",
+    "ok": false
+   },
+   {
+    "start": 39,
+    "end": 47,
+    "kind": "city",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "Sai por R$ 1.272,50 em 18 mar.",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 11,
+    "end": 19,
+    "kind": "money",
+    "ok": false
+   },
+   {
+    "start": 23,
+    "end": 25,
+    "kind": "number",
+    "ok": false
+   },
+   {
+    "start": 26,
+    "end": 29,
+    "kind": "month",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 0,
+    "end": 0,
+    "kind": "length",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "At R$ 1,272 it is 6% under your target, with 12 days left.",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 6,
+    "end": 11,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 18,
+    "end": 19,
+    "kind": "percent",
+    "ok": true
+   },
+   {
+    "start": 45,
+    "end": 47,
+    "kind": "days",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "Prices will rise, this is your last chance.",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 7,
+    "end": 16,
+    "kind": "promise",
+    "ok": false
+   },
+   {
+    "start": 31,
+    "end": 42,
+    "kind": "promise",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "À 1 272 R$, c'est 78 R$ sous l'objectif, après 23 relevés.",
+  "facts": {
+   "kind": "target",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 2,
+    "end": 7,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 18,
+    "end": 20,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 47,
+    "end": 49,
+    "kind": "readings",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "text": "Faltan 12 días y el total es R$ 1.272, garantizado.",
+  "facts": {
+   "kind": "target",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": false,
+  "marks": [
+   {
+    "start": 7,
+    "end": 9,
+    "kind": "days",
+    "ok": true
+   },
+   {
+    "start": 32,
+    "end": 37,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 39,
+    "end": 47,
+    "kind": "promise",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "text": "Mancano 12 giorni: 1.272 reais con GOL, ritorno il 24 marzo.",
+  "facts": {
+   "kind": "target",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "ok": true,
+  "marks": [
+   {
+    "start": 8,
+    "end": 10,
+    "kind": "days",
+    "ok": true
+   },
+   {
+    "start": 19,
+    "end": 24,
+    "kind": "money",
+    "ok": true
+   },
+   {
+    "start": 35,
+    "end": 38,
+    "kind": "airline",
+    "ok": true
+   },
+   {
+    "start": 51,
+    "end": 53,
+    "kind": "number",
+    "ok": true
+   },
+   {
+    "start": 54,
+    "end": 59,
+    "kind": "month",
+    "ok": true
+   }
+  ]
+ }
+]

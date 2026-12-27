@@ -1,0 +1,1392 @@
+[
+ {
+  "name": "meta (pt)",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Na meta: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Fica R$ 78 abaixo da sua meta de R$ 1.350.",
+    "No último aviso eram R$ 1.400."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "meta (en)",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "On target: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "That is R$ 78 under your target of R$ 1,350.",
+    "The last alert was at R$ 1,400."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "meta (es)",
+  "facts": {
+   "kind": "target",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "En la meta: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Queda R$ 78 por debajo de tu meta de R$ 1.350.",
+    "En el último aviso eran R$ 1.400."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "meta (it)",
+  "facts": {
+   "kind": "target",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Obiettivo raggiunto: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "È R$ 78 sotto il tuo obiettivo di R$ 1.350.",
+    "Nell'ultimo avviso erano R$ 1.400."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "meta (fr)",
+  "facts": {
+   "kind": "target",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Objectif atteint : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "C'est 78 R$ sous votre objectif de 1 350 R$.",
+    "Au dernier avis, c'était 1 400 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "meta exata (pt)",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1272,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Na meta: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "É exatamente a sua meta de R$ 1.272."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "meta exata (en)",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1272,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "On target: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "That is exactly your target of R$ 1,272."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "meta exata (es)",
+  "facts": {
+   "kind": "target",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1272,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "En la meta: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Es exactamente tu meta de R$ 1.272."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "meta exata (it)",
+  "facts": {
+   "kind": "target",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1272,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Obiettivo raggiunto: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "È esattamente il tuo obiettivo di R$ 1.272."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "meta exata (fr)",
+  "facts": {
+   "kind": "target",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1272,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Objectif atteint : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "C'est exactement votre objectif de 1 272 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "só ida com extras (pt)",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": null,
+   "airline": "GOL",
+   "cost": {
+    "fare": 420,
+    "bags": 130,
+    "seat": 35,
+    "credit": 20
+   },
+   "target": 600,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Na meta: São Paulo para Recife por R$ 565",
+   "lines": [
+    "Ida qua, 17 mar, GOL.",
+    "Tarifa R$ 420 + mala R$ 130 + assento R$ 35 − pontos R$ 20 = R$ 565.",
+    "Fica R$ 35 abaixo da sua meta de R$ 600.",
+    "No último aviso eram R$ 1.400."
+   ],
+   "footer": "/comprei encerra a busca. /meta 500 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "só ida com extras (en)",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": null,
+   "airline": "GOL",
+   "cost": {
+    "fare": 420,
+    "bags": 130,
+    "seat": 35,
+    "credit": 20
+   },
+   "target": 600,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "On target: São Paulo to Recife for R$ 565",
+   "lines": [
+    "Out Wed, 17 Mar, GOL.",
+    "Fare R$ 420 + bag R$ 130 + seat R$ 35 − points R$ 20 = R$ 565.",
+    "That is R$ 35 under your target of R$ 600.",
+    "The last alert was at R$ 1,400."
+   ],
+   "footer": "/bought ends the search. /target 500 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "só ida com extras (es)",
+  "facts": {
+   "kind": "target",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": null,
+   "airline": "GOL",
+   "cost": {
+    "fare": 420,
+    "bags": 130,
+    "seat": 35,
+    "credit": 20
+   },
+   "target": 600,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "En la meta: São Paulo a Recife por R$ 565",
+   "lines": [
+    "Ida mié 17 mar, GOL.",
+    "Tarifa R$ 420 + maleta R$ 130 + asiento R$ 35 − puntos R$ 20 = R$ 565.",
+    "Queda R$ 35 por debajo de tu meta de R$ 600.",
+    "En el último aviso eran R$ 1.400."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 500 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "só ida com extras (it)",
+  "facts": {
+   "kind": "target",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": null,
+   "airline": "GOL",
+   "cost": {
+    "fare": 420,
+    "bags": 130,
+    "seat": 35,
+    "credit": 20
+   },
+   "target": 600,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Obiettivo raggiunto: São Paulo, Recife, a R$ 565",
+   "lines": [
+    "Andata mer 17 mar, GOL.",
+    "Tariffa R$ 420 + bagaglio R$ 130 + posto R$ 35 − punti R$ 20 = R$ 565.",
+    "È R$ 35 sotto il tuo obiettivo di R$ 600.",
+    "Nell'ultimo avviso erano R$ 1.400."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 500 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "só ida com extras (fr)",
+  "facts": {
+   "kind": "target",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": null,
+   "airline": "GOL",
+   "cost": {
+    "fare": 420,
+    "bags": 130,
+    "seat": 35,
+    "credit": 20
+   },
+   "target": 600,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Objectif atteint : São Paulo, Recife, à 565 R$",
+   "lines": [
+    "Aller mer. 17 mars, GOL.",
+    "Tarif 420 R$ + bagage 130 R$ + siège 35 R$ − points 20 R$ = 565 R$.",
+    "C'est 35 R$ sous votre objectif de 600 R$.",
+    "Au dernier avis, c'était 1 400 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 500 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "preço baixo (pt)",
+  "facts": {
+   "kind": "low",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Preço baixo para esta busca: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Está acima da meta de R$ 1.100, mas só 1 em cada 10 leituras desta busca foi tão baixa."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "preço baixo (en)",
+  "facts": {
+   "kind": "low",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Low for this search: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "It is above your target of R$ 1,100, but only 1 in 10 readings of this search was this low."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "preço baixo (es)",
+  "facts": {
+   "kind": "low",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Precio bajo para esta búsqueda: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Está por encima de la meta de R$ 1.100, pero solo 1 de cada 10 lecturas de esta búsqueda fue tan baja."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "preço baixo (it)",
+  "facts": {
+   "kind": "low",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Prezzo basso per questa ricerca: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "È sopra l'obiettivo di R$ 1.100, ma solo 1 lettura su 10 di questa ricerca è stata così bassa."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "preço baixo (fr)",
+  "facts": {
+   "kind": "low",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": null,
+   "returned": false
+  },
+  "message": {
+   "title": "Prix bas pour cette recherche : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "C'est au-dessus de l'objectif de 1 100 R$, mais seul 1 relevé sur 10 de cette recherche a été aussi bas."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "prazo (pt)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 2,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Seu prazo está acabando: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Faltam 2 dias para o seu prazo e o valor cabe no teto de R$ 1.600.",
+    "No último aviso eram R$ 1.400."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "prazo (en)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 2,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Your deadline is close: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "You have 2 days left to decide and it fits your ceiling of R$ 1,600.",
+    "The last alert was at R$ 1,400."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "prazo (es)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 2,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Tu plazo se acaba: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Faltan 2 días para tu plazo y el valor cabe en el tope de R$ 1.600.",
+    "En el último aviso eran R$ 1.400."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "prazo (it)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 2,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "La tua scadenza è vicina: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "Mancano 2 giorni alla tua scadenza e il valore rientra nel tetto di R$ 1.600.",
+    "Nell'ultimo avviso erano R$ 1.400."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "prazo (fr)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 2,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Votre échéance approche : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "Il reste 2 jours avant votre échéance et le prix tient dans le plafond de 1 600 R$.",
+    "Au dernier avis, c'était 1 400 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "prazo amanhã (pt)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 1,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Seu prazo está acabando: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Falta 1 dia para o seu prazo e o valor cabe no teto de R$ 1.600.",
+    "No último aviso eram R$ 1.400."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "prazo amanhã (en)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 1,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Your deadline is close: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "You have 1 day left to decide and it fits your ceiling of R$ 1,600.",
+    "The last alert was at R$ 1,400."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "prazo amanhã (es)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 1,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Tu plazo se acaba: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Falta 1 día para tu plazo y el valor cabe en el tope de R$ 1.600.",
+    "En el último aviso eran R$ 1.400."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "prazo amanhã (it)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 1,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "La tua scadenza è vicina: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "Manca 1 giorno alla tua scadenza e il valore rientra nel tetto di R$ 1.600.",
+    "Nell'ultimo avviso erano R$ 1.400."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "prazo amanhã (fr)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 1,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Votre échéance approche : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "Il reste 1 jour avant votre échéance et le prix tient dans le plafond de 1 600 R$.",
+    "Au dernier avis, c'était 1 400 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "prazo hoje (pt)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 0,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Seu prazo está acabando: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Hoje é o último dia do seu prazo e o valor cabe no teto de R$ 1.600.",
+    "No último aviso eram R$ 1.400."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "prazo hoje (en)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 0,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Your deadline is close: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "Today is your last day to decide and it fits your ceiling of R$ 1,600.",
+    "The last alert was at R$ 1,400."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "prazo hoje (es)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 0,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Tu plazo se acaba: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Hoy es el último día de tu plazo y el valor cabe en el tope de R$ 1.600.",
+    "En el último aviso eran R$ 1.400."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "prazo hoje (it)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 0,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "La tua scadenza è vicina: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "Oggi è l'ultimo giorno utile e il valore rientra nel tetto di R$ 1.600.",
+    "Nell'ultimo avviso erano R$ 1.400."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "prazo hoje (fr)",
+  "facts": {
+   "kind": "deadline",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1100,
+   "ceiling": 1600,
+   "daysLeft": 0,
+   "readings": 23,
+   "lastAlert": 1400,
+   "returned": false
+  },
+  "message": {
+   "title": "Votre échéance approche : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "C'est le dernier jour de votre échéance et le prix tient dans le plafond de 1 600 R$.",
+    "Au dernier avis, c'était 1 400 R$."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ },
+ {
+  "name": "voltou (pt)",
+  "facts": {
+   "kind": "target",
+   "lang": "pt",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1280,
+   "returned": true
+  },
+  "message": {
+   "title": "Na meta: São Paulo para Recife por R$ 1.272",
+   "lines": [
+    "Ida qua, 17 mar, volta qua, 24 mar, GOL.",
+    "Tarifa R$ 1.012 + mala R$ 260 = R$ 1.272.",
+    "Fica R$ 78 abaixo da sua meta de R$ 1.350.",
+    "O preço subiu depois do último aviso e voltou a esse patamar."
+   ],
+   "footer": "/comprei encerra a busca. /meta 1140 muda a meta. /parar pausa.",
+   "button": "Abrir no Google Flights"
+  }
+ },
+ {
+  "name": "voltou (en)",
+  "facts": {
+   "kind": "target",
+   "lang": "en",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1280,
+   "returned": true
+  },
+  "message": {
+   "title": "On target: São Paulo to Recife for R$ 1,272",
+   "lines": [
+    "Out Wed, 17 Mar, back Wed, 24 Mar, GOL.",
+    "Fare R$ 1,012 + bag R$ 260 = R$ 1,272.",
+    "That is R$ 78 under your target of R$ 1,350.",
+    "The price rose after the last alert and is now back at that level."
+   ],
+   "footer": "/bought ends the search. /target 1140 changes the target. /stop pauses it.",
+   "button": "Open in Google Flights"
+  }
+ },
+ {
+  "name": "voltou (es)",
+  "facts": {
+   "kind": "target",
+   "lang": "es",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1280,
+   "returned": true
+  },
+  "message": {
+   "title": "En la meta: São Paulo a Recife por R$ 1.272",
+   "lines": [
+    "Ida mié 17 mar, vuelta mié 24 mar, GOL.",
+    "Tarifa R$ 1.012 + maleta R$ 260 = R$ 1.272.",
+    "Queda R$ 78 por debajo de tu meta de R$ 1.350.",
+    "El precio subió después del último aviso y volvió a ese nivel."
+   ],
+   "footer": "/comprado cierra la búsqueda. /meta 1140 cambia la meta. /parar la pausa.",
+   "button": "Abrir en Google Flights"
+  }
+ },
+ {
+  "name": "voltou (it)",
+  "facts": {
+   "kind": "target",
+   "lang": "it",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1280,
+   "returned": true
+  },
+  "message": {
+   "title": "Obiettivo raggiunto: São Paulo, Recife, a R$ 1.272",
+   "lines": [
+    "Andata mer 17 mar, ritorno mer 24 mar, GOL.",
+    "Tariffa R$ 1.012 + bagaglio R$ 260 = R$ 1.272.",
+    "È R$ 78 sotto il tuo obiettivo di R$ 1.350.",
+    "Il prezzo è salito dopo l'ultimo avviso ed è tornato a quel livello."
+   ],
+   "footer": "/comprato chiude la ricerca. /obiettivo 1140 cambia l'obiettivo. /ferma la mette in pausa.",
+   "button": "Apri in Google Flights"
+  }
+ },
+ {
+  "name": "voltou (fr)",
+  "facts": {
+   "kind": "target",
+   "lang": "fr",
+   "origin": "São Paulo",
+   "destination": "Recife",
+   "depart": "2027-03-17",
+   "comeback": "2027-03-24",
+   "airline": "GOL",
+   "cost": {
+    "fare": 1012,
+    "bags": 260,
+    "seat": 0,
+    "credit": 0
+   },
+   "target": 1350,
+   "ceiling": 1600,
+   "daysLeft": 12,
+   "readings": 23,
+   "lastAlert": 1280,
+   "returned": true
+  },
+  "message": {
+   "title": "Objectif atteint : São Paulo, Recife, à 1 272 R$",
+   "lines": [
+    "Aller mer. 17 mars, retour mer. 24 mars, GOL.",
+    "Tarif 1 012 R$ + bagage 260 R$ = 1 272 R$.",
+    "C'est 78 R$ sous votre objectif de 1 350 R$.",
+    "Le prix a monté après le dernier avis, puis est revenu à ce niveau."
+   ],
+   "footer": "/achete clôt la recherche. /objectif 1140 change l'objectif. /arreter la met en pause.",
+   "button": "Ouvrir dans Google Flights"
+  }
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "name": "primeira",
+  "now": "2026-09-01T12:17:00Z",
+  "loads": [
+   {
+    "id": "a",
+    "cost": 1,
+    "lastCheck": null,
+    "weight": 1
+   }
+  ],
+  "budget": {
+   "quota": 250,
+   "reserve": 25,
+   "used": 0,
+   "renewsAt": "2026-10-01T00:00:00Z"
+  },
+  "turns": [
+   {
+    "id": "a",
+    "due": true,
+    "reason": "first",
+    "gapHours": 3.1454074074074074,
+    "nextAt": 1788265020
+   }
+  ]
+ },
+ {
+  "name": "cedo",
+  "now": "2026-09-01T12:17:00Z",
+  "loads": [
+   {
+    "id": "a",
+    "cost": 1,
+    "lastCheck": "2026-09-01T11:17:00Z",
+    "weight": 1
+   }
+  ],
+  "budget": {
+   "quota": 250,
+   "reserve": 25,
+   "used": 1,
+   "renewsAt": "2026-10-01T00:00:00Z"
+  },
+  "turns": [
+   {
+    "id": "a",
+    "due": false,
+    "reason": "wait",
+    "gapHours": 3.159449404761905,
+    "nextAt": 1788272794
+   }
+  ]
+ },
+ {
+  "name": "na vez",
+  "now": "2026-09-01T12:17:00Z",
+  "loads": [
+   {
+    "id": "a",
+    "cost": 1,
+    "lastCheck": "2026-09-01T03:17:00Z",
+    "weight": 1
+   }
+  ],
+  "budget": {
+   "quota": 250,
+   "reserve": 25,
+   "used": 1,
+   "renewsAt": "2026-10-01T00:00:00Z"
+  },
+  "turns": [
+   {
+    "id": "a",
+    "due": true,
+    "reason": "due",
+    "gapHours": 3.159449404761905,
+    "nextAt": 1788243994
+   }
+  ]
+ },
+ {
+  "name": "sem cota",
+  "now": "2026-09-01T12:17:00Z",
+  "loads": [
+   {
+    "id": "a",
+    "cost": 1,
+    "lastCheck": "2026-09-01T03:17:00Z",
+    "weight": 1
+   }
+  ],
+  "budget": {
+   "quota": 250,
+   "reserve": 25,
+   "used": 225,
+   "renewsAt": "2026-10-01T00:00:00Z"
+  },
+  "turns": [
+   {
+    "id": "a",
+    "due": false,
+    "reason": "no_budget",
+    "gapHours": null,
+    "nextAt": 1790812800
+   }
+  ]
+ },
+ {
+  "name": "duas vigias",
+  "now": "2026-09-01T12:17:00Z",
+  "loads": [
+   {
+    "id": "a",
+    "cost": 1,
+    "lastCheck": "2026-09-01T03:17:00Z",
+    "weight": 1
+   },
+   {
+    "id": "b",
+    "cost": 2,
+    "lastCheck": "2026-09-01T07:17:00Z",
+    "weight": 2
+   }
+  ],
+  "budget": {
+   "quota": 250,
+   "reserve": 25,
+   "used": 40,
+   "renewsAt": "2026-10-01T00:00:00Z"
+  },
+  "turns": [
+   {
+    "id": "a",
+    "due": false,
+    "reason": "wait",
+    "gapHours": 11.476486486486486,
+    "nextAt": 1788273935
+   },
+   {
+    "id": "b",
+    "due": false,
+    "reason": "wait",
+    "gapHours": 11.476486486486486,
+    "nextAt": 1788288335
+   }
+  ]
+ }
+]
