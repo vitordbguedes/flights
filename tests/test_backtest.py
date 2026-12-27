@@ -25,6 +25,14 @@ def test_ninguem_paga_menos_que_o_melhor_possivel():
         )
 
 
+def test_janela_de_um_dia_nao_escapa_para_datas_de_fora():
+    for index in range(8):
+        trip = Trip("teste", index, Scenario(window_days=1))
+        first = policies.version_one(trip)
+        assert first.paid >= policies.best_possible(trip).paid
+        assert first.searches == policies.V1_SEARCHES_PER_DATE * first.readings
+
+
 def test_versao_1_esgota_a_cota_em_treze_leituras():
     results = [policies.version_one(trip) for trip in trips()]
     assert max(result.searches for result in results) <= policies.QUOTA

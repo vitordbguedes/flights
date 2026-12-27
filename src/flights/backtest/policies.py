@@ -20,8 +20,8 @@ from flights.telegram import Inbox
 
 REACTION = timedelta(hours=2)
 QUOTA = 250
-V1_SEARCHES = 18
 V1_DATES = 6
+V1_SEARCHES_PER_DATE = 3
 
 
 @dataclass(frozen=True, slots=True)
@@ -56,16 +56,17 @@ def look_once_a_day(trip: Trip) -> Result:
 
 
 def version_one(trip: Trip) -> Result:
-    """Seis datas, 18 buscas por execução, sem controle de cota."""
+    """Até seis datas, três buscas em cada uma, sem controle de cota."""
     size = (trip.watch.depart_to - trip.watch.depart_from).days + 1
     step = max(1, size // V1_DATES)
-    dates = [trip.watch.depart_from + timedelta(days=step * n) for n in range(V1_DATES)]
+    dates = [trip.watch.depart_from + timedelta(days=step * n) for n in range(min(V1_DATES, size))]
+    price = V1_SEARCHES_PER_DATE * len(dates)
     searches = readings = 0
     last = trip.start
     for now in trip.wakes():
-        if searches + V1_SEARCHES > QUOTA:
+        if searches + price > QUOTA:
             break  # HTTP 429 até o fim do mês, sem avisar ninguém
-        searches += V1_SEARCHES
+        searches += price
         readings += 1
         last = now
         total, day, airline = trip.best_at(now, days=dates)
