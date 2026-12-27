@@ -41,6 +41,9 @@ ignore = [
   "RUF003",
 ]
 
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR0917"]
+
 [tool.mypy]
 strict = true
 mypy_path = "src"
@@ -49,6 +52,7 @@ plugins = ["pydantic.mypy"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tools"]
 addopts = "-q"
 
 [tool.coverage.run]
