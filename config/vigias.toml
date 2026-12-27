@@ -1,0 +1,27 @@
+# Vigia pública, a mesma que o site mostra quando o modo real está ligado.
+# Para a sua viagem, copie o repositório para um privado e troque estes valores:
+# quem vê este arquivo vê para onde e quando você vai.
+
+[budget]
+quota = 250        # buscas por mês do plano gratuito da SerpApi
+reserve = 25       # guardadas para confirmar o preço exato
+renews_on_day = 1  # dia em que a cota renova
+
+[writer]
+# Usados só para acrescentar uma frase. Sem GEMINI_API_KEY, o texto padrão vai sozinho.
+models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+
+[[watch]]
+id = "rio-porto-alegre"
+origin = "GIG"
+destination = "POA"
+origin_name = "Rio de Janeiro"
+destination_name = "Porto Alegre"
+depart_from = 2027-03-08
+depart_to = 2027-04-30
+stay_days = 5
+buy_by = 2027-02-20
+target = 780        # custo total: tarifa, mala e assento, ida e volta
+ceiling = 1100
+bags = 1
+lang = "pt"
