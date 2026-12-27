@@ -60,6 +60,8 @@ export interface SimulationInput {
   start: Instant;
   outages?: readonly Outage[];
   params?: RuleParams;
+  /** Um mercado já montado para a mesma semente e rota. */
+  market?: Market;
 }
 
 export function simulate(input: SimulationInput): Step[] {
@@ -90,9 +92,9 @@ class Watcher {
   #peak = 0;
   #deadlineSent = false;
 
-  constructor({ watch, seed, start, outages = [], params = RULE }: SimulationInput) {
+  constructor({ watch, seed, start, outages = [], params = RULE, market }: SimulationInput) {
     this.#watch = watch;
-    this.#market = new Market(seed, watch.origin, watch.destination);
+    this.#market = market ?? new Market(seed, watch.origin, watch.destination);
     this.#params = params;
     this.#outages = outages;
     this.#start = start;
