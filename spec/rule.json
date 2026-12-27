@@ -1,0 +1,9 @@
+{
+  "nota": "Parâmetros padrão da regra. Cada um foi escolhido no backtest; ver docs/decisoes e docs/analise/backtest.md.",
+  "min_drop_pct": 3,
+  "low_quantile_pct": 10,
+  "low_min_readings": 12,
+  "last_call_days": 2,
+  "rearm_hours": 72,
+  "max_details_per_check": 2
+}

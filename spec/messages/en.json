@@ -1,0 +1,48 @@
+{
+  "locale": "en",
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "month_names": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "date": "{weekday}, {day} {month}",
+  "money": { "prefix": "R$ ", "thousands": ",", "suffix": "" },
+  "headline": {
+    "target": "On target: {origin} to {destination} for {total}",
+    "low": "Low for this search: {origin} to {destination} for {total}",
+    "deadline": "Your deadline is close: {origin} to {destination} for {total}"
+  },
+  "trip": { "round": "Out {depart}, back {comeback}, {airline}.", "one_way": "Out {depart}, {airline}." },
+  "cost": { "fare": "Fare {fare}", "bags": "bag {bags}", "seat": "seat {seat}", "credit": "points {credit}" },
+  "why": {
+    "target": "That is {gap} under your target of {target}.",
+    "target_exact": "That is exactly your target of {target}.",
+    "low": "It is above your target of {target}, but only 1 in 10 readings of this search was this low.",
+    "deadline": "You have {days} days left to decide and it fits your ceiling of {ceiling}.",
+    "deadline_one": "You have 1 day left to decide and it fits your ceiling of {ceiling}.",
+    "deadline_today": "Today is your last day to decide and it fits your ceiling of {ceiling}."
+  },
+  "again": "The last alert was at {last}.",
+  "back": "The price rose after the last alert and is now back at that level.",
+  "next": "{bought} ends the search. {target_command} {example} changes the target. {stop} pauses it.",
+  "button": "Open in Google Flights",
+  "blind": "I have not been able to read prices from {origin} to {destination} for {hours} hours. Cause: {cause}. Until I am back, my silence does not mean the price is high.",
+  "recovered": "I can read prices from {origin} to {destination} again, after {hours} hours.",
+  "expired": "The deadline for {origin} to {destination} has passed. I took {readings} readings and the lowest total cost was {lowest}. The search is closed.",
+  "causes": {
+    "quota": "this month's search quota is used up",
+    "network": "the price source did not respond",
+    "format": "the source changed its response format",
+    "empty": "the source answered with no prices",
+    "auth": "the source rejected the key"
+  },
+  "commands": { "bought": "/bought", "stop": "/stop", "resume": "/resume", "target": "/target", "status": "/status" },
+  "replies": {
+    "bought": "Have a good trip. The search from {origin} to {destination} is closed.",
+    "stop": "Search paused. {resume} restarts it.",
+    "resume": "Search restarted.",
+    "target": "New target: {target}.",
+    "target_invalid": "I did not get the target. Write it like this: {target_command} 850. It has to be lower than your ceiling of {ceiling}.",
+    "status": "{origin} to {destination}: {readings} readings. Now, {total}. Lowest so far, {lowest}. Target, {target}.",
+    "status_empty": "{origin} to {destination}: no reading yet."
+  },
+  "promises": ["guarantee", "will go up", "will rise", "will drop", "will fall", "never again", "best possible price", "last chance", "unmissable", "for sure", "hurry"]
+}

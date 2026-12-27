@@ -1,0 +1,48 @@
+{
+  "locale": "fr",
+  "months": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+  "month_names": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+  "weekdays": ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."],
+  "date": "{weekday} {day} {month}",
+  "money": { "prefix": "", "thousands": " ", "suffix": " R$" },
+  "headline": {
+    "target": "Objectif atteint : {origin}, {destination}, à {total}",
+    "low": "Prix bas pour cette recherche : {origin}, {destination}, à {total}",
+    "deadline": "Votre échéance approche : {origin}, {destination}, à {total}"
+  },
+  "trip": { "round": "Aller {depart}, retour {comeback}, {airline}.", "one_way": "Aller {depart}, {airline}." },
+  "cost": { "fare": "Tarif {fare}", "bags": "bagage {bags}", "seat": "siège {seat}", "credit": "points {credit}" },
+  "why": {
+    "target": "C'est {gap} sous votre objectif de {target}.",
+    "target_exact": "C'est exactement votre objectif de {target}.",
+    "low": "C'est au-dessus de l'objectif de {target}, mais seul 1 relevé sur 10 de cette recherche a été aussi bas.",
+    "deadline": "Il reste {days} jours avant votre échéance et le prix tient dans le plafond de {ceiling}.",
+    "deadline_one": "Il reste 1 jour avant votre échéance et le prix tient dans le plafond de {ceiling}.",
+    "deadline_today": "C'est le dernier jour de votre échéance et le prix tient dans le plafond de {ceiling}."
+  },
+  "again": "Au dernier avis, c'était {last}.",
+  "back": "Le prix a monté après le dernier avis, puis est revenu à ce niveau.",
+  "next": "{bought} clôt la recherche. {target_command} {example} change l'objectif. {stop} la met en pause.",
+  "button": "Ouvrir dans Google Flights",
+  "blind": "Depuis {hours} heures, je n'arrive pas à lire les prix de {origin} à {destination}. Motif : {cause}. Tant que je ne suis pas de retour, mon silence ne veut pas dire que le prix est élevé.",
+  "recovered": "Je lis à nouveau les prix de {origin} à {destination}, après {hours} heures.",
+  "expired": "L'échéance pour {origin}, {destination}, est passée. J'ai fait {readings} relevés et le coût total le plus bas a été de {lowest}. La recherche est close.",
+  "causes": {
+    "quota": "le quota de recherches du mois est épuisé",
+    "network": "la source de prix n'a pas répondu",
+    "format": "la source a changé le format de sa réponse",
+    "empty": "la source a répondu sans aucun prix",
+    "auth": "la source a refusé la clé"
+  },
+  "commands": { "bought": "/achete", "stop": "/arreter", "resume": "/reprendre", "target": "/objectif", "status": "/statut" },
+  "replies": {
+    "bought": "Bon voyage. J'ai clos la recherche de {origin} à {destination}.",
+    "stop": "Recherche en pause. {resume} la relance.",
+    "resume": "Recherche relancée.",
+    "target": "Nouvel objectif : {target}.",
+    "target_invalid": "Je n'ai pas compris l'objectif. Écrivez-le ainsi : {target_command} 850. Il doit être inférieur au plafond de {ceiling}.",
+    "status": "{origin} à {destination} : {readings} relevés. Maintenant, {total}. Plus bas jusqu'ici, {lowest}. Objectif, {target}.",
+    "status_empty": "{origin} à {destination} : pas encore de relevé."
+  },
+  "promises": ["garanti", "va monter", "va baisser", "va augmenter", "plus jamais", "meilleur prix possible", "dernière chance", "immanquable", "à coup sûr", "dépêchez"]
+}

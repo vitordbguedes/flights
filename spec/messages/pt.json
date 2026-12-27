@@ -1,0 +1,48 @@
+{
+  "locale": "pt-BR",
+  "months": ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
+  "month_names": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"],
+  "weekdays": ["seg", "ter", "qua", "qui", "sex", "sáb", "dom"],
+  "date": "{weekday}, {day} {month}",
+  "money": { "prefix": "R$ ", "thousands": ".", "suffix": "" },
+  "headline": {
+    "target": "Na meta: {origin} para {destination} por {total}",
+    "low": "Preço baixo para esta busca: {origin} para {destination} por {total}",
+    "deadline": "Seu prazo está acabando: {origin} para {destination} por {total}"
+  },
+  "trip": { "round": "Ida {depart}, volta {comeback}, {airline}.", "one_way": "Ida {depart}, {airline}." },
+  "cost": { "fare": "Tarifa {fare}", "bags": "mala {bags}", "seat": "assento {seat}", "credit": "pontos {credit}" },
+  "why": {
+    "target": "Fica {gap} abaixo da sua meta de {target}.",
+    "target_exact": "É exatamente a sua meta de {target}.",
+    "low": "Está acima da meta de {target}, mas só 1 em cada 10 leituras desta busca foi tão baixa.",
+    "deadline": "Faltam {days} dias para o seu prazo e o valor cabe no teto de {ceiling}.",
+    "deadline_one": "Falta 1 dia para o seu prazo e o valor cabe no teto de {ceiling}.",
+    "deadline_today": "Hoje é o último dia do seu prazo e o valor cabe no teto de {ceiling}."
+  },
+  "again": "No último aviso eram {last}.",
+  "back": "O preço subiu depois do último aviso e voltou a esse patamar.",
+  "next": "{bought} encerra a busca. {target_command} {example} muda a meta. {stop} pausa.",
+  "button": "Abrir no Google Flights",
+  "blind": "Estou há {hours} horas sem conseguir ler os preços de {origin} para {destination}. Motivo: {cause}. Até eu voltar, meu silêncio não quer dizer preço alto.",
+  "recovered": "Voltei a ler os preços de {origin} para {destination} depois de {hours} horas.",
+  "expired": "O prazo de {origin} para {destination} terminou. Foram {readings} leituras e o menor custo total foi {lowest}. Encerrei a busca.",
+  "causes": {
+    "quota": "a cota de buscas do mês acabou",
+    "network": "a fonte de preços não respondeu",
+    "format": "a fonte mudou o formato da resposta",
+    "empty": "a fonte respondeu sem nenhum preço",
+    "auth": "a chave da fonte foi recusada"
+  },
+  "commands": { "bought": "/comprei", "stop": "/parar", "resume": "/voltar", "target": "/meta", "status": "/status" },
+  "replies": {
+    "bought": "Boa viagem. Encerrei a busca de {origin} para {destination}.",
+    "stop": "Busca pausada. {resume} retoma.",
+    "resume": "Busca retomada.",
+    "target": "Meta nova: {target}.",
+    "target_invalid": "Não entendi a meta. Escreva assim: {target_command} 850. Ela precisa ser menor que o teto de {ceiling}.",
+    "status": "{origin} para {destination}: {readings} leituras. Agora, {total}. Menor até aqui, {lowest}. Meta, {target}.",
+    "status_empty": "{origin} para {destination}: ainda sem leitura."
+  },
+  "promises": ["garantid", "vai subir", "vai cair", "vai aumentar", "vai baixar", "nunca mais", "melhor preço possível", "última chance", "imperdível", "com certeza", "corra"]
+}
