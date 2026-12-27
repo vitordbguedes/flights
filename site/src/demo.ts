@@ -33,7 +33,7 @@ export interface CalendarDay extends Quote {
 }
 
 export const HORIZON_DAYS = 30;
-export const WINDOW_DAYS = 56;
+export const WINDOW_DAYS = 42;
 export const MAX_WINDOW_DAYS = 84;
 export const OUTAGE_HOURS = 72;
 const LEAD_DAYS = 49;
@@ -80,6 +80,7 @@ export function marketFor(seed: string, trip: Trip): Market {
   return market;
 }
 
+/** Custo mínimo de cada dia: a tarifa que a varredura traz mais a mala mais barata. */
 export function calendarAt(watch: Watch, seed: string, at: Instant): CalendarDay[] {
   return marketFor(seed, watch)
     .quotes(watch, at)

@@ -12,22 +12,22 @@ import { useLocale } from "../i18n";
 
 const ORDER: readonly GateId[] = ["reading", "ceiling", "reason", "novelty", "confirmed"];
 const WIDTH = 1000;
-const HEIGHT = 210;
-const FIRST = 96;
-const GAP = 168;
-const START = 34;
-const DROP = 26;
+const GROUND = 176;
+const START = 18;
+const RUNWAY = 936;
+const FIRST = 60;
+const GAP = 172;
 
 const gateX = (gate: number): number => FIRST + gate * GAP;
-const pathY = (x: number): number => START + ((x - FIRST) / GAP) * DROP;
+const pathY = (x: number): number => START + ((GROUND - START) * x) / RUNWAY;
 
 export function DecisionPath({ check, number }: { check: Check; number: number }) {
   const { copy } = useLocale();
   const { decide, decision } = copy;
   const stopped = stoppedBy(check.decision);
   const stop = stopped ? ORDER.indexOf(stopped) : ORDER.length;
-  const runway = gateX(ORDER.length) - 40;
-  const end = stop < ORDER.length ? gateX(stop) : runway;
+  const landed = stop === ORDER.length;
+  const end = landed ? RUNWAY : gateX(stop);
   const values = {
     drop: RULE.minDropPct,
     quantile: RULE.lowQuantilePct,
@@ -44,38 +44,46 @@ export function DecisionPath({ check, number }: { check: Check; number: number }
         <figcaption>
           {fill(decide.chart, { n: number })}: {decision[check.reading.outcome].toLowerCase()}
         </figcaption>
-        <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} aria-hidden="true">
-          <line class="ground" x1="0" x2={WIDTH} y1={HEIGHT - 22} y2={HEIGHT - 22} />
+        <svg viewBox={`0 0 ${WIDTH} ${GROUND + 4}`} aria-hidden="true">
+          <line class="ground" x1="0" x2={WIDTH} y1={GROUND} y2={GROUND} />
+          <path class="glide-plan" d={`M0 ${pathY(0)}L${RUNWAY} ${GROUND}`} />
           {ORDER.map((id, i) => (
-            <g key={id} class="fix" data-reached={i <= stop}>
-              <line x1={gateX(i)} x2={gateX(i)} y1={pathY(gateX(i)) + 8} y2={HEIGHT - 22} />
-              <text x={gateX(i) + 7} y={HEIGHT - 32}>
-                {decision.gates[id]}
-              </text>
-              <rect x={gateX(i) - 4} y={pathY(gateX(i)) - 4} width="8" height="8" />
-            </g>
+            <line
+              key={id}
+              class="fix"
+              x1={gateX(i)}
+              x2={gateX(i)}
+              y1={pathY(gateX(i))}
+              y2={GROUND + 4}
+            />
           ))}
-          <path class="glide-plan" d={`M0 ${pathY(0)}L${runway} ${pathY(runway)}`} />
           <path
             class="glide"
             data-outcome={check.reading.outcome}
             d={`M0 ${pathY(0)}L${end} ${pathY(end)}`}
           />
-          {stop < ORDER.length ? (
+          {landed ? null : (
             <>
-              <path
-                class="missed"
-                d={`M${end} ${pathY(end)}C${end + 40} ${pathY(end) + 8} ${end + 60} ${pathY(end) - 34} ${end + 120} ${Math.max(14, pathY(end) - 58)}`}
-              />
-              <text class="missed-label" x={end + 126} y={Math.max(18, pathY(end) - 54)}>
+              <path class="missed" d={missedPath(end)} />
+              <text x={end + 128} y={Math.max(14, pathY(end) - 46)}>
                 {decide.away}
               </text>
             </>
-          ) : null}
-          <g class="runway" data-on={stop === ORDER.length}>
-            <path d={`M${runway} ${pathY(runway)}V${HEIGHT - 22}`} />
-            <rect x={runway} y={HEIGHT - 26} width={WIDTH - runway} height="8" />
-            <text x={runway + 8} y={HEIGHT - 34}>
+          )}
+          {ORDER.map((id, i) => (
+            <rect
+              key={id}
+              class="fix-mark"
+              data-state={i < stop ? "pass" : i === stop ? "stop" : "ahead"}
+              x={gateX(i) - 4.5}
+              y={pathY(gateX(i)) - 4.5}
+              width="9"
+              height="9"
+            />
+          ))}
+          <g class="runway" data-on={landed}>
+            <rect x={RUNWAY} y={GROUND - 4} width={WIDTH - RUNWAY} height="8" />
+            <text x={WIDTH} y={GROUND - 12}>
               {decide.out}
             </text>
           </g>
@@ -91,4 +99,10 @@ export function DecisionPath({ check, number }: { check: Check; number: number }
       </ol>
     </section>
   );
+}
+
+/** Arremetida: sai da trava onde a leitura parou e volta a subir. */
+function missedPath(x: number): string {
+  const y = pathY(x);
+  return `M${x} ${y}C${x + 34} ${y + 8} ${x + 56} ${y - 26} ${x + 122} ${Math.max(10, y - 50)}`;
 }

@@ -222,7 +222,13 @@ function Plot({ checks, index, limits, onIndex }: Pick<Props, "checks" | "index"
         )}
         <line class="axis" x1={LEFT} x2={width - RIGHT} y1={HEIGHT} y2={HEIGHT} />
         {days.map((at) => (
-          <text class="axis-label" key={at} x={x(at)} y={HEIGHT + 18}>
+          <text
+            class="axis-label"
+            key={at}
+            x={x(at)}
+            y={HEIGHT + 18}
+            data-edge={at === first ? "start" : x(at) > width - 40 ? "end" : undefined}
+          >
             {dayMonth(localDay(at), lang)}
           </text>
         ))}

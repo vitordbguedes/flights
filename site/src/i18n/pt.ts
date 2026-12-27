@@ -37,10 +37,10 @@ export const pt = {
     ceiling: "Teto",
   },
   calendar: {
-    title: "Custo total por dia de ida",
-    hint: "Cada linha é uma semana. O traço preto é a sua meta: arraste.",
+    title: "Menor custo por dia de ida",
+    hint: "Tarifa mais a mala mais barata. O traço preto é a sua meta: arraste.",
     above: "acima da meta",
-    under: "na meta ou abaixo",
+    under: "pode caber na meta",
     handle: "Meta de custo total",
     stale: "Sem leitura agora. Este é o último calendário lido, de {when}.",
     cell: "{depart}: a partir de {total}",
@@ -52,8 +52,8 @@ export const pt = {
     partsNoBag: "só a tarifa, sem mala",
     count: {
       zero: "Nenhuma data na meta",
-      one: "1 data na meta",
-      other: "{n} datas na meta",
+      one: "1 data pode caber na meta",
+      other: "{n} datas podem caber na meta",
     },
   },
   decision: {

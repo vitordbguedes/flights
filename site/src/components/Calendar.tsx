@@ -41,18 +41,27 @@ export function Calendar({ watch, days, reading, staleSince, domain, onTarget }:
   const { lang, copy } = useLocale();
   const text = copy.calendar;
   const [active, setActive] = useState<Day | null>(null);
-  const byDay = useMemo(() => new Map(days.map((day) => [day.depart, day])), [days]);
-  const cheapest = days.reduce((best, day) => (day.bound < best.bound ? day : best));
   const chosen = staleSince === null ? reading.depart : null;
+  const exact = chosen === null ? null : reading.total;
+  // Depois da confirmação, o dia escolhido mostra o custo exato no lugar do mínimo.
+  const shownDays = useMemo(
+    () => days.map((day) => (exact !== null && day.depart === chosen ? { ...day, bound: exact } : day)),
+    [days, chosen, exact],
+  );
+  const byDay = useMemo(() => new Map(shownDays.map((day) => [day.depart, day])), [shownDays]);
+  const cheapest = shownDays.reduce((best, day) => (day.bound < best.bound ? day : best));
   const shown = byDay.get(active ?? chosen ?? cheapest.depart) ?? cheapest;
   const weeks = weekStarts(watch.departFrom, watch.departTo);
+  const months = weeks.map((monday, row) => monthOf(monday, row, watch.departFrom, lang));
+  // A alça da meta fica na primeira semana sem nome de mês, para um não cobrir o outro.
+  const handleRow = Math.max(0, months.indexOf(""));
 
   const place = (value: number): number => {
     const share = (domain.high - value) / (domain.high - domain.low);
     return Math.round(Math.min(1, Math.max(0, share)) * 1000) / 10;
   };
   const targetAt = place(watch.target);
-  const under = days.filter((day) => day.bound <= watch.target).length;
+  const under = shownDays.filter((day) => day.bound <= watch.target).length;
 
   const drag = (event: PointerEvent & { currentTarget: HTMLElement }) => {
     const plot = event.currentTarget.closest(".week")?.querySelector(".week-plot");
@@ -99,7 +108,7 @@ export function Calendar({ watch, days, reading, staleSince, domain, onTarget }:
       <div class="weeks">
         {weeks.map((monday, row) => (
           <div class="week" key={monday}>
-            <span class="week-month">{monthOf(monday, row, watch.departFrom, lang)}</span>
+            <span class="week-month">{months[row]}</span>
             <div class="week-plot">
               {Array.from({ length: 7 }, (_, column) => {
                 const day = byDay.get(monday + column);
@@ -158,7 +167,7 @@ export function Calendar({ watch, days, reading, staleSince, domain, onTarget }:
                 );
               })}
             </div>
-            {row === 0 ? (
+            {row === handleRow ? (
               <span
                 class="target-handle"
                 role="slider"

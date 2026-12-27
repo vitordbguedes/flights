@@ -1,7 +1,7 @@
 /** A faixa de dados da viagem, como o cabeçalho de uma carta de aproximação. */
 
 import type { ComponentChildren } from "preact";
-import { useMemo } from "preact/hooks";
+import { useMemo, useState } from "preact/hooks";
 import { MAX_WINDOW_DAYS, type Limits, type Trip } from "../demo";
 import { formatDay, parseDay, type Day } from "../engine/dates";
 import { MESSAGES, ROUTES, cityName, hasRoute } from "../engine/spec";
@@ -15,6 +15,10 @@ interface Props {
   onTrip: (trip: Trip) => void;
   onLimits: (limits: Limits) => void;
 }
+
+/** No celular a faixa começa fechada, para o calendário caber na primeira tela. */
+const startsOpen = (): boolean =>
+  typeof matchMedia === "undefined" || matchMedia("(min-width: 721px)").matches;
 
 const STAYS = [2, 3, 4, 5, 7, 10, 14, 21];
 
@@ -34,6 +38,7 @@ function Field({ label, children }: { label: string; children: ComponentChildren
 export function Briefing({ trip, limits, today, onTrip, onLimits }: Props) {
   const { lang, copy } = useLocale();
   const { brief } = copy;
+  const [open] = useState(startsOpen);
   const reachable = useMemo(
     () => cities.filter((code) => hasRoute(trip.origin, code)),
     [trip.origin],
@@ -67,7 +72,7 @@ export function Briefing({ trip, limits, today, onTrip, onLimits }: Props) {
   };
 
   return (
-    <details class="brief" open>
+    <details class="brief" open={open}>
       <summary class="brief-summary">
         <strong>
           {cityName(trip.origin)}, {cityName(trip.destination)}

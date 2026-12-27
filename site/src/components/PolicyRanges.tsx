@@ -53,10 +53,16 @@ export function PolicyRanges() {
                   <span class="ranges-half" style={span(row.p25, row.p75)} />
                   <span class="ranges-mean" style={{ left: at(row.media) }} />
                 </td>
-                <td>{decimal(row.media, lang)}</td>
-                <td>{id === "hoje" ? "" : `${integer(row.pagou_menos, lang)}%`}</td>
-                <td>{id === "hoje" ? "" : `${integer(row.pagou_mais, lang)}%`}</td>
-                <td>{row.buscas > 0 ? integer(row.buscas, lang) : ""}</td>
+                <td data-label={text.mean}>{decimal(row.media, lang)}</td>
+                <td data-label={text.less}>
+                  {id === "hoje" ? "" : `${integer(row.pagou_menos, lang)}%`}
+                </td>
+                <td data-label={text.more}>
+                  {id === "hoje" ? "" : `${integer(row.pagou_mais, lang)}%`}
+                </td>
+                <td data-label={text.searches}>
+                  {row.buscas > 0 ? integer(row.buscas, lang) : ""}
+                </td>
               </tr>
             );
           })}

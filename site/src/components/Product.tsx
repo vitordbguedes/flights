@@ -200,11 +200,13 @@ function useDomain(watch: Watch, seed: string, checks: readonly Check[]): Domain
     const bounds = sample.flatMap((check) =>
       calendarAt(watch, seed, check.at).map((day) => day.bound),
     );
-    const low = Math.min(...bounds);
-    const high = Math.max(...bounds);
+    bounds.sort((a, b) => a - b);
+    const low = bounds[0] ?? 0;
+    // Os poucos dias muito caros batem no topo; esticar a escala por eles esconderia os baratos.
+    const high = bounds[Math.floor(bounds.length * 0.94)] ?? low + 100;
     return {
-      low: Math.floor((low - (high - low) * 0.12) / 10) * 10,
-      high: Math.ceil((high + (high - low) * 0.03) / 10) * 10,
+      low: Math.floor((low - (high - low) * 0.1) / 10) * 10,
+      high: Math.ceil(high / 10) * 10,
     };
     // A meta não muda os preços: refazer a escala a cada arraste só custaria tempo.
   }, [key]);
