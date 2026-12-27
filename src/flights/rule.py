@@ -59,11 +59,17 @@ class Decision:
 
 
 def low_mark(history: Sequence[int], params: RuleParams) -> int | None:
-    """O valor abaixo do qual um preço está entre os mais baixos que esta vigia já viu."""
+    """O valor abaixo do qual um preço é baixo para o que esta vigia já viu.
+
+    Precisa estar entre os mais baixos e também cair abaixo do valor típico. Sem a segunda
+    condição, um preço parado há dias empataria com o próprio histórico e viraria aviso.
+    """
     if len(history) < params.low_min_readings:
         return None
-    rank = -(-params.low_quantile_pct * len(history) // 100)  # teto da divisão inteira
-    return sorted(history)[max(rank, 1) - 1]
+    ordered = sorted(history)
+    rank = -(-params.low_quantile_pct * len(ordered) // 100)  # divisão inteira para cima
+    typical = ordered[(len(ordered) - 1) // 2]
+    return min(ordered[max(rank, 1) - 1], drop_limit(typical, params))
 
 
 def drop_limit(total: int, params: RuleParams) -> int:

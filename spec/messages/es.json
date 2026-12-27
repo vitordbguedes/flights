@@ -26,7 +26,7 @@
   "button": "Abrir en Google Flights",
   "blind": "Llevo {hours} horas sin poder leer los precios de {origin} a {destination}. Motivo: {cause}. Hasta que vuelva, mi silencio no significa precio alto.",
   "recovered": "Volví a leer los precios de {origin} a {destination} después de {hours} horas.",
-  "expired": "El plazo de {origin} a {destination} terminó. Fueron {readings} lecturas y el menor costo total fue {lowest}. Cerré la búsqueda.",
+  "expired": "El plazo de {origin} a {destination} terminó. El menor costo total fue {lowest}. Lecturas hechas: {readings}. Cerré la búsqueda.",
   "causes": {
     "quota": "se acabó la cuota de búsquedas del mes",
     "network": "la fuente de precios no respondió",
@@ -41,7 +41,7 @@
     "resume": "Búsqueda retomada.",
     "target": "Meta nueva: {target}.",
     "target_invalid": "No entendí la meta. Escríbela así: {target_command} 850. Tiene que ser menor que el tope de {ceiling}.",
-    "status": "{origin} a {destination}: {readings} lecturas. Ahora, {total}. Mínimo hasta aquí, {lowest}. Meta, {target}.",
+    "status": "{origin} a {destination}. Ahora, {total}. Mínimo hasta aquí, {lowest}. Meta, {target}. Lecturas hechas: {readings}.",
     "status_empty": "{origin} a {destination}: todavía sin lectura."
   },
   "promises": ["garantiz", "va a subir", "va a bajar", "subirá", "bajará", "nunca más", "mejor precio posible", "última oportunidad", "imperdible", "con seguridad", "corre"]

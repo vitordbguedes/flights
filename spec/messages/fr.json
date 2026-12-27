@@ -26,7 +26,7 @@
   "button": "Ouvrir dans Google Flights",
   "blind": "Depuis {hours} heures, je n'arrive pas à lire les prix de {origin} à {destination}. Motif : {cause}. Tant que je ne suis pas de retour, mon silence ne veut pas dire que le prix est élevé.",
   "recovered": "Je lis à nouveau les prix de {origin} à {destination}, après {hours} heures.",
-  "expired": "L'échéance pour {origin}, {destination}, est passée. J'ai fait {readings} relevés et le coût total le plus bas a été de {lowest}. La recherche est close.",
+  "expired": "L'échéance pour {origin}, {destination}, est passée. Le coût total le plus bas a été de {lowest}. Relevés effectués : {readings}. La recherche est close.",
   "causes": {
     "quota": "le quota de recherches du mois est épuisé",
     "network": "la source de prix n'a pas répondu",
@@ -41,7 +41,7 @@
     "resume": "Recherche relancée.",
     "target": "Nouvel objectif : {target}.",
     "target_invalid": "Je n'ai pas compris l'objectif. Écrivez-le ainsi : {target_command} 850. Il doit être inférieur au plafond de {ceiling}.",
-    "status": "{origin} à {destination} : {readings} relevés. Maintenant, {total}. Plus bas jusqu'ici, {lowest}. Objectif, {target}.",
+    "status": "{origin} à {destination}. Maintenant, {total}. Plus bas jusqu'ici, {lowest}. Objectif, {target}. Relevés effectués : {readings}.",
     "status_empty": "{origin} à {destination} : pas encore de relevé."
   },
   "promises": ["garanti", "va monter", "va baisser", "va augmenter", "plus jamais", "meilleur prix possible", "dernière chance", "immanquable", "à coup sûr", "dépêchez"]

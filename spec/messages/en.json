@@ -26,7 +26,7 @@
   "button": "Open in Google Flights",
   "blind": "I have not been able to read prices from {origin} to {destination} for {hours} hours. Cause: {cause}. Until I am back, my silence does not mean the price is high.",
   "recovered": "I can read prices from {origin} to {destination} again, after {hours} hours.",
-  "expired": "The deadline for {origin} to {destination} has passed. I took {readings} readings and the lowest total cost was {lowest}. The search is closed.",
+  "expired": "The deadline for {origin} to {destination} has passed. The lowest total cost was {lowest}. Readings taken: {readings}. The search is closed.",
   "causes": {
     "quota": "this month's search quota is used up",
     "network": "the price source did not respond",
@@ -41,7 +41,7 @@
     "resume": "Search restarted.",
     "target": "New target: {target}.",
     "target_invalid": "I did not get the target. Write it like this: {target_command} 850. It has to be lower than your ceiling of {ceiling}.",
-    "status": "{origin} to {destination}: {readings} readings. Now, {total}. Lowest so far, {lowest}. Target, {target}.",
+    "status": "{origin} to {destination}. Now, {total}. Lowest so far, {lowest}. Target, {target}. Readings taken: {readings}.",
     "status_empty": "{origin} to {destination}: no reading yet."
   },
   "promises": ["guarantee", "will go up", "will rise", "will drop", "will fall", "never again", "best possible price", "last chance", "unmissable", "for sure", "hurry"]
