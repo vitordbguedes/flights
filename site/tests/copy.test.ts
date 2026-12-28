@@ -7,6 +7,7 @@ import { fill, money } from "../src/engine/template";
 import { sum, type Facts } from "../src/engine/types";
 import { verify, type MarkKind } from "../src/engine/verify";
 import { COPY, type Copy } from "../src/i18n";
+import { SIGNATURE } from "../src/i18n/signature";
 
 const FACTS: Omit<Facts, "lang"> = {
   kind: "target",
@@ -62,5 +63,13 @@ describe.each(TRANSLATED)("copy %s", (lang) => {
 
   it("has no em dash", () => {
     expect(strings(COPY[lang]).filter((item) => item.includes("\u2014"))).toEqual([]);
+  });
+});
+
+describe.each(LANGUAGES)("signature %s", (lang) => {
+  it("carries the copyright of the author, without em dash", () => {
+    const { copyright, by, portfolio } = SIGNATURE[lang];
+    expect(copyright).toMatch(/^© 2026 Vitor Guedes · FlightS, /);
+    expect([copyright, by, portfolio].filter((item) => item.includes("\u2014"))).toEqual([]);
   });
 });

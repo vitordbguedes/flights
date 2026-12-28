@@ -9,6 +9,7 @@ import { summaryOf } from "../evidence";
 import { dayMonth, fill, integer } from "../format";
 import { useLocale } from "../i18n";
 import { REPOSITORY, STACK, TESTS, repositoryFile } from "../project";
+import { CopyrightBand } from "./Signature";
 
 export function LimitsSection() {
   const { lang, copy } = useLocale();
@@ -110,5 +111,10 @@ function Row({ label, value }: { label: string; value: string }) {
 
 export function Footer() {
   const { copy } = useLocale();
-  return <footer class="foot">{copy.footer}</footer>;
+  return (
+    <footer class="foot">
+      <CopyrightBand />
+      <p class="foot-note">{copy.footer}</p>
+    </footer>
+  );
 }
