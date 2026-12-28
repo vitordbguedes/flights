@@ -1375,6 +1375,10 @@ th {
   color: var(--ink-soft);
 }
 
+.sheet dd {
+  overflow-wrap: anywhere;
+}
+
 .live-facts {
   display: flex;
   flex-wrap: wrap;
