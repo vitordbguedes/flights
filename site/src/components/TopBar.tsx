@@ -29,21 +29,22 @@ export function TopBar({ page, onLanguage }: Props) {
           <a href="#produto">{nav.home}</a>
         )}
       </nav>
-      <label class="topbar-lang">
-        <span class="visually-hidden">{nav.language}</span>
-        <select
-          value={lang}
-          onChange={(event) => {
-            onLanguage(event.currentTarget.value as Lang);
-          }}
-        >
-          {LANGUAGES.map((code) => (
-            <option key={code} value={code}>
-              {LANGUAGE_NAMES[code]}
-            </option>
-          ))}
-        </select>
-      </label>
+      <nav class="topbar-lang" aria-label={nav.language}>
+        {LANGUAGES.map((code) => (
+          <button
+            key={code}
+            type="button"
+            lang={code}
+            title={LANGUAGE_NAMES[code]}
+            aria-current={code === lang ? "true" : undefined}
+            onClick={() => {
+              if (code !== lang) onLanguage(code);
+            }}
+          >
+            {code.toUpperCase()}
+          </button>
+        ))}
+      </nav>
       <a class="topbar-code" href={REPOSITORY}>
         {nav.code}
       </a>

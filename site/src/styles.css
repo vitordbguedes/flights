@@ -160,11 +160,26 @@ th {
   margin-left: auto;
 }
 
-.topbar-lang select {
+.topbar-lang {
+  display: flex;
+  gap: 14px;
+  color: var(--ink-soft);
+}
+
+.topbar-lang button {
   border: 0;
   background: transparent;
-  padding: 10px 2px;
+  padding: 10px 0;
   cursor: pointer;
+  color: inherit;
+}
+
+.topbar-lang button:hover,
+.topbar-lang button[aria-current] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
 }
 
 /* Abertura */
@@ -557,7 +572,6 @@ th {
   color: var(--ink-soft);
   border-bottom-color: var(--ink);
 }
-
 
 .gates th:nth-child(n + 2):nth-child(-n + 3),
 .gates td:nth-child(2),
@@ -1159,7 +1173,6 @@ th {
   text-align: left;
 }
 
-
 .ranges small {
   display: block;
   font-size: 12.5px;
@@ -1377,6 +1390,7 @@ th {
   }
 
   .topbar-lang {
+    gap: 10px;
     margin-left: auto;
   }
 
