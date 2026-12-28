@@ -317,7 +317,11 @@ export const pt = {
         spread: "Dispersão dentro da rota (desvio do log)",
         monthly: "Oscilação mensal por rota e companhia",
       },
-      approx: { underHalf: "pouco menos de 50%", overHalf: "pouco mais de 50%", sixty: "quase 60%" },
+      approx: {
+        underHalf: "pouco menos de 50%",
+        overHalf: "pouco mais de 50%",
+        sixty: "quase 60%",
+      },
     },
     compare: {
       title: "A comparação",
@@ -384,6 +388,7 @@ export const pt = {
       ],
     },
     sources: "Fontes",
+    anacSource: "ANAC, tarifas aéreas domésticas, no agregado voos-em-numeros (MIT)",
   },
   footer:
     "Projeto autoral de Vitor Guedes. Construído com Claude Code; a regra de negócio, a decisão de produto e a validação são minhas.",

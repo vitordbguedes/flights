@@ -96,7 +96,13 @@ function Calibration() {
   const text = copy.analysis.market;
   const rows = Object.entries(calibration.linhas) as [
     RowId,
-    { referencia: number | string; simulador: number; menor?: number; maior?: number; fonte: string },
+    {
+      referencia: number | string;
+      simulador: number;
+      menor?: number;
+      maior?: number;
+      fonte: string;
+    },
   ][];
   const show = (value: number): string =>
     decimal(value, lang, Number.isInteger(value) ? 0 : value < 1 || value === 2.04 ? 2 : 1);
@@ -144,9 +150,7 @@ function Scenarios() {
   return (
     <div class="subpart">
       <h3>{text.scenarios}</h3>
-      <p class="lead">
-        {fill(text.scenarioText, { n: integer(BACKTEST.cenarios_viagens, lang) })}
-      </p>
+      <p class="lead">{fill(text.scenarioText, { n: integer(BACKTEST.cenarios_viagens, lang) })}</p>
       <div class="scroll wide-table">
         <table class="data">
           <thead>
@@ -332,16 +336,18 @@ function RunTable() {
   );
 }
 
+const ANAC_SOURCE =
+  "https://github.com/ivadivad/voos-em-numeros/tree/47e0b13a48152036537dfb2efff877876f25e2d8";
+
 const SOURCES: readonly { href: string; label: string }[] = [
-  {
-    href: "https://github.com/ivadivad/voos-em-numeros/tree/47e0b13a48152036537dfb2efff877876f25e2d8",
-    label: "ANAC, tarifas aéreas domésticas, no agregado voos-em-numeros (MIT)",
-  },
   {
     href: "https://cowles.yale.edu/sites/default/files/2022-09/d2103-r.pdf",
     label: "Williams, K. Dynamic Airline Pricing and Seat Availability. Cowles Foundation, 2020",
   },
-  { href: "https://serpapi.com/google-flights-calendar-api", label: "SerpApi, Google Flights Calendar API" },
+  {
+    href: "https://serpapi.com/google-flights-calendar-api",
+    label: "SerpApi, Google Flights Calendar API",
+  },
   { href: "https://serpapi.com/pricing", label: "SerpApi, Pricing" },
   {
     href: "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows",
@@ -351,9 +357,12 @@ const SOURCES: readonly { href: string; label: string }[] = [
 ];
 
 function Sources() {
-  const { lang } = useLocale();
+  const { lang, copy } = useLocale();
   return (
     <ul class="plain">
+      <li>
+        <a href={ANAC_SOURCE}>{copy.analysis.anacSource}</a>
+      </li>
       {SOURCES.map((source) => (
         <li key={source.href}>
           <a href={source.href}>{source.label}</a>
