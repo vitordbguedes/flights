@@ -1,0 +1,57 @@
+# Publica o site a cada mudança na main e de novo quando a vigia real grava uma leitura.
+name: Site
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Vigia]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  testes:
+    # Uma leitura nova só troca o live.json: o código já passou pelos testes.
+    if: github.event_name != 'workflow_run'
+    uses: ./.github/workflows/testes.yml
+
+  publicar:
+    needs: testes
+    # Enquanto o Pages não estiver ligado em Settings, os testes rodam e a publicação espera.
+    if: >-
+      !cancelled() && github.event.repository.has_pages &&
+      (needs.testes.result == 'success' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Última leitura da vigia real, se houver
+        run: tools/memoria.sh ler live.json site/public/live.json
+      - run: npm ci && npm run build
+        working-directory: site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+      - uses: actions/deploy-pages@v5
+        id: pages

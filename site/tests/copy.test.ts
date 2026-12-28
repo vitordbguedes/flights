@@ -32,10 +32,23 @@ const strings = (value: unknown): string[] =>
       ? Object.values(value).flatMap(strings)
       : [];
 
-/** Idiomas que ainda reaproveitam o português ficam de fora até ganharem texto próprio. */
-const TRANSLATED = LANGUAGES.filter((lang) => lang === "pt" || COPY[lang] !== COPY.pt);
+/** Os espaços a preencher de cada frase, na ordem do objeto. */
+const slots = (value: unknown): string[] =>
+  strings(value).map((item) => (item.match(/\{\w+\}/g) ?? []).sort().join(" "));
 
-describe.each(TRANSLATED)("copy %s", (lang) => {
+describe.each(LANGUAGES.filter((lang) => lang !== "pt"))("translation %s", (lang) => {
+  it("fills the same blanks as the Portuguese text", () => {
+    expect(slots(COPY[lang])).toEqual(slots(COPY.pt));
+  });
+
+  it("has its own text", () => {
+    const original = strings(COPY.pt);
+    const sentences = strings(COPY[lang]).filter((item) => item.length > 40);
+    expect(sentences.filter((item) => original.includes(item))).toEqual([]);
+  });
+});
+
+describe.each(LANGUAGES)("copy %s", (lang) => {
   const facts: Facts = { ...FACTS, lang };
   const text: Copy["writer"] = COPY[lang].writer;
   const total = sum(facts.cost);
@@ -67,9 +80,9 @@ describe.each(TRANSLATED)("copy %s", (lang) => {
 });
 
 describe.each(LANGUAGES)("signature %s", (lang) => {
-  it("carries the copyright of the author, without em dash", () => {
-    const { copyright, by, portfolio } = SIGNATURE[lang];
-    expect(copyright).toMatch(/^© 2026 Vitor Guedes · FlightS, /);
-    expect([copyright, by, portfolio].filter((item) => item.includes("\u2014"))).toEqual([]);
+  it("carries the name and the copyright of the author", () => {
+    const { copyright, project } = SIGNATURE[lang];
+    expect(copyright).toMatch(/^© 2026 Vitor Guedes\. \S/);
+    expect(project).toMatch(/ Vitor Guedes$/);
   });
 });

@@ -1,8 +1,9 @@
 [project]
 name = "flights"
-version = "2.0.0"
+version = "2.1.0"
 description = "Agente que vigia tarifas aéreas e só avisa quando o preço pede decisão."
 readme = "README.md"
+license-files = ["LICENSE", "TERCEIROS.md"]
 requires-python = ">=3.12"
 authors = [{ name = "Vitor Guedes" }]
 dependencies = ["httpx>=0.28", "pydantic>=2.10"]

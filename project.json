@@ -1,0 +1,70 @@
+{
+  "slug": "flights",
+  "nome": "FlightS",
+  "estado": "mvp",
+  "periodo": "2026",
+  "frase": {
+    "pt": "Um agente que vigia o preço de uma passagem, soma a mala à tarifa e só chama quando vale comprar.",
+    "en": "An agent that watches the price of a flight, adds the bag to the fare and only pings you when it is worth buying.",
+    "es": "Un agente que vigila el precio de un pasaje, suma la maleta a la tarifa y solo avisa cuando vale la pena comprar.",
+    "it": "Un agente che sorveglia il prezzo di un volo, somma il bagaglio alla tariffa e avvisa solo quando conviene comprare.",
+    "fr": "Un agent qui surveille le prix d'un vol, ajoute le bagage au tarif et n'alerte que lorsqu'il vaut la peine d'acheter."
+  },
+  "site": "https://vitordbguedes.github.io/flights/",
+  "repo": "https://github.com/vitordbguedes/flights",
+  "repo_publico": true,
+  "dados": "simulados",
+  "dados_nota": {
+    "pt": "Preços simulados na demonstração e na comparação, com tarifa média real da ANAC. Reais no registro da versão 1.",
+    "en": "Simulated prices in the demo and in the comparison, on top of real average fares from ANAC. Real in the version 1 log.",
+    "es": "Precios simulados en la demostración y en la comparación, con tarifa media real de la ANAC. Reales en el registro de la versión 1.",
+    "it": "Prezzi simulati nella dimostrazione e nel confronto, con tariffa media reale dell'ANAC. Reali nel registro della versione 1.",
+    "fr": "Prix simulés dans la démonstration et la comparaison, avec le tarif moyen réel de l'ANAC. Réels dans le journal de la version 1."
+  },
+  "numeros": [
+    {
+      "valor": "6,5%",
+      "rotulo": {
+        "pt": "a menos que comprar no primeiro dia, na média de 2.000 viagens simuladas",
+        "en": "less than buying on the first day, averaged over 2,000 simulated trips",
+        "es": "menos que comprar el primer día, en el promedio de 2.000 viajes simulados",
+        "it": "in meno rispetto a comprare il primo giorno, nella media di 2.000 viaggi simulati",
+        "fr": "de moins qu'un achat le premier jour, en moyenne sur 2 000 voyages simulés"
+      },
+      "fonte": "data/backtest/resultado.json"
+    },
+    {
+      "valor": "18 para 1",
+      "rotulo": {
+        "pt": "buscas por leitura, da versão 1 para a versão 2",
+        "en": "searches per reading, from version 1 to version 2",
+        "es": "búsquedas por lectura, de la versión 1 a la versión 2",
+        "it": "ricerche per lettura, dalla versione 1 alla versione 2",
+        "fr": "recherches par relevé, de la version 1 à la version 2"
+      },
+      "fonte": "docs/decisoes/0002-uma-busca-por-leitura.md"
+    },
+    {
+      "valor": "13",
+      "rotulo": {
+        "pt": "leituras com preço real na versão 1, e 4 viraram aviso",
+        "en": "readings with real prices in version 1, 4 of which became alerts",
+        "es": "lecturas con precio real en la versión 1, y 4 se convirtieron en aviso",
+        "it": "letture con prezzi reali nella versione 1, di cui 4 diventate avvisi",
+        "fr": "relevés avec des prix réels dans la version 1, dont 4 devenus des alertes"
+      },
+      "fonte": "data/v1/registro.csv"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Pydantic",
+    "GitHub Actions",
+    "SerpApi",
+    "Gemini",
+    "Telegram",
+    "TypeScript",
+    "Preact",
+    "Vite"
+  ]
+}

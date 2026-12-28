@@ -94,7 +94,7 @@ export function Product({ today }: { today: Day }) {
 
   return (
     <main id="produto">
-      <header class="hero hero-model">
+      <header class="hero">
         <div class="hero-title">
           <h1>{copy.hero.title}</h1>
           <ByLine />

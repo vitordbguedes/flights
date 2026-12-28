@@ -15,6 +15,10 @@ export function decimal(value: number, lang: Lang, digits = 1): string {
   }).format(value);
 }
 
+/** Diferença com sinal, com o sinal de menos tipográfico. */
+export const signed = (value: number, lang: Lang, digits = 1): string =>
+  `${value > 0 ? "+" : value < 0 ? "\u2212" : ""}${decimal(Math.abs(value), lang, digits)}`;
+
 export const integer = (value: number, lang: Lang): string => decimal(value, lang, 0);
 
 export function clock(at: Instant): string {

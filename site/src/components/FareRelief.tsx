@@ -17,6 +17,7 @@ import {
   PLAY,
   SWAY,
   css,
+  drawGrain,
   drawModel,
   project,
   toScreen,
@@ -50,8 +51,8 @@ interface Props {
 }
 
 /** Subida da planta à maquete e crescimento até a leitura da tela, na primeira vez que aparece. */
-const RISE_MS = 2600;
-const GROW = { from: 500, ms: 3800 };
+const RISE_MS = 1500;
+const GROW = { from: 150, ms: 3000 };
 const PIN_FADE_MS = 500;
 /** Depois da abertura: um giro lento de vai e volta, e a frente seguindo a linha do tempo. */
 const DRIFT_MS = 32_000;
@@ -141,6 +142,8 @@ export function FareRelief({ watch, seed, today, checks, index, domain }: Props)
       drawModel(context, terrain, projection, colors, (sheet) => {
         printSheet(context, sheet, now.table, now.grid, colors, now);
       });
+      drawGrain(context, { width, height });
+      drawFront(context, projection, now.grid, state.front, colors);
       const shown = clamp01((state.front - (now.table.rows.length - 1) + 0.15) / 0.15);
       const fade = state.introDone ? 1 : shown;
       // O alfinete anda junto com a borda da frente enquanto ela alcança a leitura nova.
@@ -375,8 +378,38 @@ function printSheet(
   const last = table.departs.at(-1);
   if (first !== undefined) write(dayMonth(first, lang), along(plot.left, line, 1, 0), "left");
   if (last !== undefined) write(dayMonth(last, lang), along(plot.right, line, 1, 0), "right");
-  write(`${copy.relief.depart} \u2192`, along((plot.left + plot.right) / 2, line, 1, 0), "center");
+  write(copy.relief.depart, along((plot.left + plot.right) / 2, line, 1, 0), "center");
   write(copy.relief.watched, along(plot.left * 0.45, (plot.top + plot.bottom) / 2, 0, 1), "center");
+  context.restore();
+}
+
+/** A leitura atual: uma linha de luz sobre a folha, na borda até onde os dias já foram lidos. */
+function drawFront(
+  context: CanvasRenderingContext2D,
+  projection: Projection,
+  grid: Grid,
+  front: number,
+  colors: Palette,
+): void {
+  if (front < 0) return;
+  const { y } = toSheet(grid, 0, front);
+  const from = toScreen(projection, plot.left - 5, y, -1);
+  const to = toScreen(projection, plot.right + 4, y, -1);
+  context.save();
+  context.strokeStyle = colors.light;
+  context.lineCap = "round";
+  for (const [width, alpha] of [
+    [9, 0.06],
+    [4, 0.14],
+    [1.2, 0.95],
+  ] as const) {
+    context.globalAlpha = alpha;
+    context.lineWidth = width;
+    context.beginPath();
+    context.moveTo(from.x, from.y);
+    context.lineTo(to.x, to.y);
+    context.stroke();
+  }
   context.restore();
 }
 
@@ -398,7 +431,7 @@ function drawPin(
   const height = heightOf(table.pin.total, domain);
   const step = terrain.levels.filter((level) => level <= height + 1e-6).at(-1) ?? 0;
   const base = toScreen(projection, x, y, step);
-  const stem = 34;
+  const stem = 40;
   const top = { x: base.x, y: base.y - stem };
 
   context.save();
@@ -406,8 +439,8 @@ function drawPin(
   context.beginPath();
   context.moveTo(Math.round(base.x) + 0.5, base.y);
   context.lineTo(Math.round(top.x) + 0.5, top.y);
-  context.lineWidth = 1;
-  context.strokeStyle = colors.ink;
+  context.lineWidth = 1.2;
+  context.strokeStyle = colors.light;
   context.stroke();
 
   context.beginPath();
@@ -467,9 +500,9 @@ function readPalette(element: Element): Palette {
     words: read("--relief-words"),
     ink: read("--ink"),
     plate: read("--plate"),
-    accent: rgbOf(read("--accent")),
-    low: rgbOf(read("--relief-low")),
-    high: rgbOf(read("--relief-high")),
+    light: read("--relief-light"),
+    accent: rgbOf(read("--relief-accent")),
+    ramp: read("--relief-ramp").split(/\s+/).map(rgbOf),
     shadow: read("--relief-shadow"),
   };
 }

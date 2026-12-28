@@ -29,7 +29,7 @@ const RIGHT = 12;
 
 export function Timeline(props: Props) {
   const { checks, index, limits, playing, cut, onIndex } = props;
-  const { lang, copy } = useLocale();
+  const { copy } = useLocale();
   const text = copy.timeline;
   const current = checks[index];
   const alerts = checks.flatMap((check, i) => (check.facts ? [i] : []));
@@ -82,7 +82,7 @@ export function Timeline(props: Props) {
           {text.redraw}
         </button>
       </div>
-      <Table checks={checks} index={index} lang={lang} />
+      <Table checks={checks} index={index} />
     </section>
   );
 }
@@ -99,7 +99,12 @@ function Quota({ used }: { used: number }) {
   );
 }
 
-function Plot({ checks, index, limits, onIndex }: Pick<Props, "checks" | "index" | "limits" | "onIndex">) {
+function Plot({
+  checks,
+  index,
+  limits,
+  onIndex,
+}: Pick<Props, "checks" | "index" | "limits" | "onIndex">) {
   const { lang, copy } = useLocale();
   const text = copy.timeline;
   const box = useRef<HTMLDivElement>(null);
@@ -180,14 +185,26 @@ function Plot({ checks, index, limits, onIndex }: Pick<Props, "checks" | "index"
         </defs>
         {gaps.map(([from, to]) => (
           <g key={from}>
-            <rect x={x(from)} y={TOP} width={x(to) - x(from)} height={HEIGHT - TOP} fill="url(#hatch)" />
+            <rect
+              x={x(from)}
+              y={TOP}
+              width={x(to) - x(from)}
+              height={HEIGHT - TOP}
+              fill="url(#hatch)"
+            />
             <text class="plot-gap" x={(x(from) + x(to)) / 2} y={HEIGHT - 8}>
               {text.gap}
             </text>
           </g>
         ))}
         {limits.ceiling <= high + pad ? (
-          <Level at={y(limits.ceiling)} width={width} label={text.ceiling} value={limits.ceiling} dashed />
+          <Level
+            at={y(limits.ceiling)}
+            width={width}
+            label={text.ceiling}
+            value={limits.ceiling}
+            dashed
+          />
         ) : null}
         <path class="cost-ahead" d={steps(checks.slice(index), x, y)} />
         <path class="cost" d={steps(checks.slice(0, index + 1), x, y)} />
@@ -306,7 +323,7 @@ function blindSpans(checks: readonly Check[]): [Instant, Instant][] {
   return spans;
 }
 
-function Table({ checks, index }: { checks: readonly Check[]; index: number; lang: string }) {
+function Table({ checks, index }: { checks: readonly Check[]; index: number }) {
   const { lang, copy } = useLocale();
   const { columns, table } = copy.timeline;
   const [open, setOpen] = useState(false);
@@ -319,7 +336,7 @@ function Table({ checks, index }: { checks: readonly Check[]; index: number; lan
     >
       <summary>{table}</summary>
       {open ? (
-        <div class="scroll">
+        <div class="scroll" tabIndex={0}>
           <table>
             <thead>
               <tr>
@@ -335,7 +352,9 @@ function Table({ checks, index }: { checks: readonly Check[]; index: number; lan
               {checks.map(({ at, reading }, i) => (
                 <tr key={at} data-outcome={reading.outcome} aria-current={i === index}>
                   <td>{moment(at, lang)}</td>
-                  <td>{reading.bound === null ? "" : money(reading.total ?? reading.bound, lang)}</td>
+                  <td>
+                    {reading.bound === null ? "" : money(reading.total ?? reading.bound, lang)}
+                  </td>
                   <td>{reading.depart === null ? "" : formatDate(reading.depart, lang)}</td>
                   <td>{copy.decision[reading.outcome]}</td>
                   <td>{reading.stoppedBy ? copy.decision.gates[reading.stoppedBy] : ""}</td>

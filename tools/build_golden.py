@@ -251,7 +251,7 @@ def verify_cases() -> Any:
             "A volta em 24 de março mantém o total em 1.272 reais.",
             "Sai por R$ 1.270 com mala.",
             "A economia é de R$ 23.",
-            "A LATAM vai subir em abril, corra para Salvador.",
+            "A LATAM vai subir em abril, corra para Manaus.",
             "Sai por R$ 1.272,50 em 18 mar.",
             "",
         ],

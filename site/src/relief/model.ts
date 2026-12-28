@@ -28,7 +28,7 @@ export interface Projection {
 
 const TURN = (-21 * Math.PI) / 180;
 const FLATTEN = 0.5;
-const RISE = 0.085;
+const RISE = 0.1;
 const SLAB = 0.022;
 /** Folga do enquadramento: o giro e a inclinação que o ponteiro pode somar sem a maquete sair. */
 export const SWAY = (7 * Math.PI) / 180;
@@ -116,9 +116,11 @@ export interface Palette {
   words: string;
   ink: string;
   plate: string;
+  /** Haste do alfinete e linha da leitura atual, sobre a folha escura. */
+  light: string;
   accent: Rgb;
-  low: Rgb;
-  high: Rgb;
+  /** Tons do mais barato ao mais caro, em partes iguais. */
+  ramp: readonly Rgb[];
   shadow: string;
 }
 
@@ -135,9 +137,13 @@ export const blend = (from: Rgb, to: Rgb, share: number): Rgb => [
 export const shade = (color: Rgb, amount: number): Rgb =>
   blend(color, amount > 0 ? [255, 255, 255] : [0, 0, 0], Math.abs(amount));
 
-/** Cor de cada nível: quanto mais caro, mais escuro. */
-export const levelColor = (level: number, palette: Palette): Rgb =>
-  blend(palette.low, palette.high, Math.pow(Math.max(0, level), 0.85));
+/** Cor de cada nível, como nas cartas de relevo: frio embaixo, quente no alto. */
+export function levelColor(level: number, { ramp }: Palette): Rgb {
+  const place = Math.min(1, Math.max(0, level)) * (ramp.length - 1);
+  const below = Math.min(ramp.length - 2, Math.floor(place));
+  const [from, to] = [ramp[below], ramp[below + 1]];
+  return from && to ? blend(from, to, place - below) : [128, 128, 128];
+}
 
 type Point = readonly [number, number];
 
@@ -186,8 +192,9 @@ export function drawModel(
     for (const ring of outline) trace(context, ring, -top);
     context.fillStyle = css(color);
     context.fill();
-    context.strokeStyle = css(shade(color, -0.22));
-    context.lineWidth = 0.6;
+    // Fio claro na aresta: é o que separa uma camada da outra sobre o fundo escuro.
+    context.strokeStyle = css(shade(color, 0.28));
+    context.lineWidth = 0.7;
     context.stroke();
   });
   if (!flooded) drawWater(context, terrain.water, at, lift(terrain.target) * rise, palette);
@@ -208,7 +215,7 @@ function drawWater(
       ring.map(([x = 0, y = 0]) => at(x, y)),
       -top,
     );
-  context.fillStyle = css(palette.accent, 0.34);
+  context.fillStyle = css(palette.accent, 0.62);
   context.fill();
   context.lineWidth = 1.5;
   context.strokeStyle = css(palette.accent);
@@ -288,7 +295,7 @@ function drawShadow(
   for (const ring of outline) {
     trace(
       context,
-      ring.map(([x, y]) => [x + step * 0.8, y + step * 0.3] as const),
+      ring.map(([x, y]) => [x + step * 1.1, y + step * 0.45] as const),
       -floor,
     );
   }
@@ -336,7 +343,7 @@ function drawWalls(
   });
   faces.forEach((path, face) => {
     if (!used[face]) return;
-    context.fillStyle = css(shade(color, -0.4 + (face / (FACES - 1)) * 0.36));
+    context.fillStyle = css(shade(color, -0.62 + (face / (FACES - 1)) * 0.5));
     context.fill(path);
   });
 }
@@ -349,4 +356,35 @@ function area(ring: Ring): number {
     sum += x1 * y2 - x2 * y1;
   }
   return sum;
+}
+
+let grain: HTMLCanvasElement | null = null;
+
+/** Grão de material sobre o que já foi desenhado: um ladrilho de ruído, feito uma vez só. */
+export function drawGrain(context: CanvasRenderingContext2D, { width, height }: Box): void {
+  if (!grain) {
+    const size = 128;
+    grain = document.createElement("canvas");
+    grain.width = size;
+    grain.height = size;
+    const tile = grain.getContext("2d");
+    if (!tile) return;
+    const image = tile.createImageData(size, size);
+    let state = 7;
+    for (let i = 0; i < image.data.length; i += 4) {
+      state = (state * 16_807) % 2_147_483_647;
+      const tone = state % 256;
+      image.data.set([tone, tone, tone, 255], i);
+    }
+    tile.putImageData(image, 0, 0);
+  }
+  const pattern = context.createPattern(grain, "repeat");
+  if (!pattern) return;
+  context.save();
+  // Só alcança a maquete: fora dela o canvas é transparente.
+  context.globalCompositeOperation = "source-atop";
+  context.globalAlpha = 0.07;
+  context.fillStyle = pattern;
+  context.fillRect(0, 0, width, height);
+  context.restore();
 }

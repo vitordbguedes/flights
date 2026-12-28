@@ -14,10 +14,10 @@ import {
   toSheet,
   waterLines,
 } from "../src/relief/terrain";
-import { seedFor } from "../src/seeds";
 
 const today = parseDay("2026-12-28");
-const seed = seedFor(today);
+// Semente fixa: a da página muda quando a tabela de sementes é refeita.
+const seed = "demo-8";
 const trip = defaultTrip(today);
 const watch = toWatch(trip, suggestLimits(trip, seed, today), "pt");
 const checks = run(watch, seed, today, []);

@@ -18,7 +18,7 @@ export const plot = { left: 11, right: columns - 9, top: 7, bottom: rows - 21 } 
 /** Espessura da placa em que o relevo é colado, na mesma unidade da altura. */
 export const PLINTH = 0.05;
 const GROUND = -1;
-const STEPS = 10;
+const STEPS = 14;
 
 export interface Grid {
   /** Quantos dias de ida há na janela e quantos dias de vigia a maquete reserva. */
@@ -79,13 +79,13 @@ export function surface(
 }
 
 /**
- * Curvas de nível: uma a cada 1/10 da escala e uma exatamente na meta, para a borda do que cabe
+ * Curvas de nível: uma a cada 1/14 da escala e uma exatamente na meta, para a borda do que cabe
  * nela ser a linha magenta. O nível 0 é a placa: tudo o que já foi lido.
  */
 export function levelsFor(target: number): number[] {
   const regular = Array.from({ length: STEPS - 1 }, (_, i) => (i + 1) / STEPS);
   const inside = target > 0 && target < 1;
-  const kept = inside ? regular.filter((level) => Math.abs(level - target) > 0.03) : regular;
+  const kept = inside ? regular.filter((level) => Math.abs(level - target) > 0.022) : regular;
   return [0, ...kept, ...(inside ? [target] : [])].sort((a, b) => a - b);
 }
 

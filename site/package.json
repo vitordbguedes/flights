@@ -1,7 +1,7 @@
 {
   "name": "flights-site",
   "private": true,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Site do FlightS: a mesma regra do agente, rodando no navegador.",
   "type": "module",
   "engines": {
@@ -15,7 +15,8 @@
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "seeds": "vite build --ssr scripts/pick-seeds.ts --outDir .ssr --emptyOutDir --logLevel warn && node .ssr/pick-seeds.js"
   },
   "dependencies": {
     "@fontsource/b612": "^6.0.0",

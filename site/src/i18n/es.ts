@@ -24,7 +24,7 @@ export const es: Copy = {
   },
   relief: {
     caption:
-      "El calendario de costo como maqueta. Cada día de ida es una columna, cada día de vigilancia es una fila y, cuanto más caro, más alto. El frente es la lectura que se muestra abajo, el alfiler marca la fecha elegida y el magenta, lo que cabe en la meta. Precios simulados; entre un día y otro el relieve está interpolado.",
+      "El calendario de costo como maqueta: cada columna es un día de ida, cada fila es un día de vigilancia y, cuanto más caro, más alto y más cálido. El magenta es lo que cabe en la meta. Entre un día y otro, el relieve está interpolado.",
     label:
       "Maqueta del costo: {departs} fechas de ida en {days} días de vigilancia. En la lectura del {when}, la fecha marcada es {depart}, por {total}.",
     depart: "fecha de ida",
@@ -269,18 +269,20 @@ export const es: Copy = {
     title: "Próximo paso",
     text: "Poner en marcha la versión 2 con precio real durante 60 días, en una ruta pública, y compararla con lo que pagaría el primer día.",
     rule: "Si no paga menos en al menos 6 de cada 10 búsquedas, la regla vuelve a revisión. En la simulación fue el {less}%.",
-    run: "Pon en marcha el tuyo",
+    run: "Cómo se activa una vigilancia real",
     runText:
-      "El agente funciona gratis en tu cuenta de GitHub. Este es el archivo con el viaje que está en pantalla.",
+      "El agente corre en GitHub Actions, sin servidor, dentro de las cuotas gratuitas. Este es el archivo con el viaje que está en pantalla.",
     steps: [
-      "Copia el repositorio a uno privado tuyo. Quien ve el archivo ve adónde y cuándo vas.",
-      "Registra SERPAPI_KEY, TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID en los Secrets. GEMINI_API_KEY es opcional.",
-      "Reemplaza el contenido de config/vigias.toml por este y activa el workflow.",
+      "El viaje queda en un repositorio privado: quien ve el archivo ve adónde y cuándo va la persona.",
+      "SERPAPI_KEY, TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID van en los Secrets. GEMINI_API_KEY es opcional.",
+      "config/vigias.toml recibe este contenido, y la variable VIGIA en ligada hace que el agente despierte solo.",
     ],
     copy: "Copiar",
     copied: "Copiado",
     airport: "aeropuerto principal de la ciudad",
     guide: "Guía de operación",
+    license:
+      "El código está abierto para lectura, con todos los derechos reservados. Para usarlo, escríbeme en {link}.",
   },
   live: {
     title: "Vigilancia real",
@@ -307,6 +309,8 @@ export const es: Copy = {
     period: "Noviembre a diciembre de 2026",
     role: "Problema, regla de decisión, producto y validación",
     data: "Reales en el registro de la versión 1 y en las tarifas medias de la ANAC. Simulados en la demostración y en la comparación.",
+    tests:
+      "{python} en Python, {shared} casos comparados entre los dos motores, {browser} en el navegador",
   },
   analysis: {
     title: "Cómo llegué a los números",
@@ -358,8 +362,8 @@ export const es: Copy = {
         min_drop_pct: "Bajada mínima del {v}%",
         low_quantile_pct: "Raro es estar en el {v}% más bajo",
         low_min_readings: "Raro solo después de {v} lecturas",
-        last_call_days: "El plazo se acaba a {v} días del final",
-        max_details_per_check: "Hasta {v} confirmaciones por lectura",
+        last_call_days: "Última llamada a {v} días del plazo",
+        max_details_per_check: "Confirmaciones por lectura: hasta {v}",
         noLow: "Sin aviso de precio raro",
         onlyTarget: "Aviso de precio raro ignorado",
       },
@@ -367,7 +371,7 @@ export const es: Copy = {
     },
     quota: {
       title: "La cuenta de la cuota",
-      text: "El plan gratuito da 250 búsquedas al mes. La versión 1 gastaba 18 por lectura, así que 13 lecturas consumían 234 y la siguiente ya no cabía. En la versión 2, una búsqueda lee el calendario entero y solo hay otra cuando el precio puede convertirse en aviso. El intervalo entre lecturas sale de la cuota que queda dividida por las horas que faltan del mes.",
+      text: "El plan gratuito da 250 búsquedas al mes. La versión 1 gastaba 18 por lectura, así que 13 lecturas consumían 234 y la siguiente ya no cabía. En la versión 2, una búsqueda lee el calendario entero y solo hay otra cuando el precio puede convertirse en aviso. El intervalo entre lecturas sale de las horas que faltan del mes divididas entre la cuota que queda.",
       formula: "intervalo = horas hasta la renovación × costo de la lectura ÷ búsquedas que quedan",
       cadence:
         "Le pedí a GitHub una ejecución cada 2 horas. Entregó una cada {median} horas en la mediana, y llegó a tardar {max}. La prueba usa estos intervalos, no los que pedí.",
@@ -377,7 +381,7 @@ export const es: Copy = {
     },
     first: {
       title: "El registro de la versión 1",
-      text: "Fueron {runs} ejecuciones. Las {logged} primeras están abajo; en las {idle} siguientes la vigilancia ya había terminado y el programa se abrió y se cerró sin hacer nada. El registro publicado no incluye la ruta, las fechas ni los valores del viaje.",
+      text: "Fueron {runs} ejecuciones hasta el 27 de diciembre. Las {logged} primeras están abajo; en las {idle} siguientes la vigilancia ya había terminado y el programa se abrió y se cerró sin hacer nada. El registro publicado no incluye la ruta, las fechas ni los valores del viaje.",
       columns: { when: "Inicio (UTC)", trigger: "Disparo", result: "Resultado", cause: "Causa" },
       triggers: { manual: "manual", agenda: "programado" },
       causes: {
@@ -401,5 +405,5 @@ export const es: Copy = {
     anacSource: "ANAC, tarifas aéreas nacionales, en el agregado voos-em-numeros (MIT)",
   },
   footer:
-    "Proyecto propio de Vitor Guedes. Hecho con Claude Code; la regla de negocio, la decisión de producto y la validación son mías.",
+    "Proyecto propio de Vitor Guedes. Hecho con agentes de IA; la regla de negocio, la decisión de producto y la validación son mías.",
 };

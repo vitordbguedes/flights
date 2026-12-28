@@ -1,0 +1,30 @@
+# Mudanças
+
+## 2.1.0, 28 de dezembro de 2026
+
+Do protótipo para o produto publicado.
+
+- **Idiomas.** Italiano e francês completos. Um teste exige que cada tradução preencha os mesmos espaços do texto em português e tenha texto próprio.
+- **Abertura.** O calendário de custo vira um relevo em 3D sobre fundo escuro, com o custo em tons de temperatura. Uma linha de luz marca a leitura do dia.
+- **Demonstração.** A página passa a abrir em um aviso de meta. Antes, em mais da metade dos dias ela abria no aviso de prazo, sem nenhuma data na meta.
+- **Celular.** O calendário aparece na primeira tela.
+- **Automação.** Testes a cada mudança, publicação do site e agente com memória em um ramo só de dados.
+- **Testes no navegador.** Computador e celular, nos cinco idiomas, com acessibilidade. Um conferente impede que o site publique um número de testes diferente do real.
+- **Documentação.** Arquitetura, decisões, análise e operação.
+- **Autoria.** Selo novo, copyright em toda página e licença com todos os direitos reservados.
+
+## 2.0.0, 27 de dezembro de 2026
+
+Reescrita do zero.
+
+- A decisão sai do modelo e vira cinco travas escritas.
+- Uma busca lê a janela inteira, e o planejador divide a cota pelo mês.
+- O agente avisa quando está cego e quando volta a ler.
+- O Gemini fica opcional: uma frase, em uma tentativa, conferida contra os fatos.
+- Mercado simulado, calibrado com a ANAC e com o estudo de Williams.
+- Comparação entre formas de comprar em 2.000 viagens simuladas.
+- Site com a mesma regra rodando no navegador.
+
+## 1.0.0, novembro de 2026
+
+Agente de uso próprio, com uma viagem só. O código não está neste repositório, porque o histórico dele tem a rota e as datas. O que ele ensinou está no [registro da versão 1](docs/analise/versao-1.md).

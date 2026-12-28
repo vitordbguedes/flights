@@ -207,7 +207,7 @@
   ]
  },
  {
-  "text": "A LATAM vai subir em abril, corra para Salvador.",
+  "text": "A LATAM vai subir em abril, corra para Manaus.",
   "facts": {
    "kind": "target",
    "lang": "pt",
@@ -257,7 +257,7 @@
    },
    {
     "start": 39,
-    "end": 47,
+    "end": 45,
     "kind": "city",
     "ok": false
    }

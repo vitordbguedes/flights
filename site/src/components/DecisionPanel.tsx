@@ -94,8 +94,5 @@ function measures(
   if (gate.id === "reading") return [gate.passed ? text.read : text.unread, ""];
   if (gate.id === "confirmed") return [gate.passed ? text.exact : "", ""];
   if (gate.id === "novelty" && gate.value === null) return [text.first, ""];
-  return [
-    gate.value === null ? "" : show(gate.value),
-    gate.limit === null ? "" : show(gate.limit),
-  ];
+  return [gate.value === null ? "" : show(gate.value), gate.limit === null ? "" : show(gate.limit)];
 }

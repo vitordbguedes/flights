@@ -1,0 +1,38 @@
+# Acorda o agente. Só roda sozinho depois que a variável VIGIA for "ligada" em
+# Settings, Secrets and variables, Actions. As chaves ficam nos Secrets, nunca no repositório.
+name: Vigia
+
+on:
+  schedule:
+    # Fora da hora cheia, quando a fila do GitHub é maior. Quem decide se gasta busca é o planejador.
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  acordar:
+    if: github.event_name == 'workflow_dispatch' || vars.VIGIA == 'ligada'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - name: Buscar a memória
+        run: tools/memoria.sh ler estado.json state/estado.json
+      - name: Acordar o agente
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: uv run --frozen --no-dev flights run --state state/estado.json --live state/live.json
+      - name: Guardar a memória
+        run: tools/memoria.sh gravar state/estado.json state/live.json

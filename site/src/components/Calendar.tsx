@@ -45,7 +45,8 @@ export function Calendar({ watch, days, reading, staleSince, domain, onTarget }:
   const exact = chosen === null ? null : reading.total;
   // Depois da confirmação, o dia escolhido mostra o custo exato no lugar do mínimo.
   const shownDays = useMemo(
-    () => days.map((day) => (exact !== null && day.depart === chosen ? { ...day, bound: exact } : day)),
+    () =>
+      days.map((day) => (exact !== null && day.depart === chosen ? { ...day, bound: exact } : day)),
     [days, chosen, exact],
   );
   const byDay = useMemo(() => new Map(shownDays.map((day) => [day.depart, day])), [shownDays]);

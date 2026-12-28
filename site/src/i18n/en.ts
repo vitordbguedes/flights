@@ -24,7 +24,7 @@ export const en: Copy = {
   },
   relief: {
     caption:
-      "The cost calendar as a scale model. Each departure day is a column, each day of watching is a row, and the pricier it is, the higher. The front edge is the reading shown below, the pin marks the chosen date and magenta is what fits the target. Simulated prices; between one day and the next the terrain is interpolated.",
+      "The cost calendar as a scale model: each column is a departure day, each row is a day of watching, and the pricier it is, the higher and warmer it gets. Magenta is what fits the target. Between one day and the next, the terrain is interpolated.",
     label:
       "Cost model: {departs} departure dates over {days} days of watching. In the reading from {when}, the marked date is {depart}, at {total}.",
     depart: "departure date",
@@ -269,18 +269,20 @@ export const en: Copy = {
     title: "Next step",
     text: "Turn on version 2 with real prices for 60 days, on a public route, and compare it with what I would pay on the first day.",
     rule: "If it does not pay less in at least 6 out of 10 searches, the rule goes back for review. In the simulation it was {less}%.",
-    run: "Run your own",
+    run: "How a real watch is turned on",
     runText:
-      "The agent runs for free on your GitHub account. This is the file with the trip on screen.",
+      "The agent runs on GitHub Actions, with no server, inside the free quotas. This is the file with the trip on screen.",
     steps: [
-      "Copy the repository into a private one of your own. Anyone who sees the file sees where and when you are going.",
-      "Add SERPAPI_KEY, TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID to Secrets. GEMINI_API_KEY is optional.",
-      "Replace the contents of config/vigias.toml with this and turn on the workflow.",
+      "The trip lives in a private repository: anyone who sees the file sees where and when the person is going.",
+      "SERPAPI_KEY, TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID go into Secrets. GEMINI_API_KEY is optional.",
+      "config/vigias.toml gets this content, and setting the VIGIA variable to ligada makes the agent wake up on its own.",
     ],
     copy: "Copy",
     copied: "Copied",
     airport: "city's main airport",
     guide: "Operations guide",
+    license:
+      "The code is open to read, with all rights reserved. To use it, write to me on {link}.",
   },
   live: {
     title: "Live watch",
@@ -307,6 +309,8 @@ export const en: Copy = {
     period: "November to December 2026",
     role: "Problem, decision rule, product and validation",
     data: "Real in the version 1 log and in ANAC's average fares. Simulated in the demo and in the comparison.",
+    tests:
+      "{python} in Python, {shared} cases compared between the two engines, {browser} in the browser",
   },
   analysis: {
     title: "How I got to the numbers",
@@ -354,8 +358,8 @@ export const en: Copy = {
         min_drop_pct: "Minimum drop of {v}%",
         low_quantile_pct: "Rare means being in the lowest {v}%",
         low_min_readings: "Rare only after {v} readings",
-        last_call_days: "Deadline kicks in {v} days before the end",
-        max_details_per_check: "Up to {v} confirmations per reading",
+        last_call_days: "Last call {v} days before the deadline",
+        max_details_per_check: "Confirmations per reading: up to {v}",
         noLow: "No rare-price alert",
         onlyTarget: "Rare-price alert ignored",
       },
@@ -363,7 +367,7 @@ export const en: Copy = {
     },
     quota: {
       title: "The quota math",
-      text: "The free plan gives 250 searches per month. Version 1 used 18 per reading, so 13 readings took 234 and the next one no longer fit. In version 2, one search reads the whole calendar and there is another only when the price could turn into an alert. The interval between readings comes from the quota left divided by the hours left in the month.",
+      text: "The free plan gives 250 searches per month. Version 1 used 18 per reading, so 13 readings took 234 and the next one no longer fit. In version 2, one search reads the whole calendar and there is another only when the price could turn into an alert. The interval between readings comes from the hours left in the month divided by the quota left.",
       formula: "interval = hours until reset × cost per reading ÷ searches left",
       cadence:
         "I asked GitHub for a run every 2 hours. It delivered one every {median} hours at the median, and once took as long as {max}. The test uses these intervals, not the ones I asked for.",
@@ -373,7 +377,7 @@ export const en: Copy = {
     },
     first: {
       title: "The version 1 log",
-      text: "There were {runs} runs. The first {logged} are below; in the next {idle} the watch had already ended and the program opened and closed without doing anything. The published log does not include the trip's route, dates or prices.",
+      text: "There were {runs} runs up to December 27. The first {logged} are below; in the next {idle} the watch had already ended and the program opened and closed without doing anything. The published log does not include the trip's route, dates or prices.",
       columns: { when: "Start (UTC)", trigger: "Trigger", result: "Result", cause: "Cause" },
       triggers: { manual: "manual", agenda: "scheduled" },
       causes: {
@@ -397,5 +401,5 @@ export const en: Copy = {
     anacSource: "ANAC, domestic airfares, in the voos-em-numeros dataset (MIT)",
   },
   footer:
-    "A personal project by Vitor Guedes. Built with Claude Code; the business rule, the product decisions and the validation are mine.",
+    "A personal project by Vitor Guedes. Built with AI agents; the business rule, the product decisions and the validation are mine.",
 };

@@ -63,7 +63,8 @@ export function describePage(lang: Lang): void {
 
 const PORTFOLIO = "https://vitordbguedes.github.io/vitor-guedes-portfolio/";
 
-export const portfolioUrl = (lang: Lang): string => (lang === "pt" ? PORTFOLIO : `${PORTFOLIO}${lang}/`);
+export const portfolioUrl = (lang: Lang): string =>
+  lang === "pt" ? PORTFOLIO : `${PORTFOLIO}${lang}/`;
 
 export interface Locale {
   lang: Lang;

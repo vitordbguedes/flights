@@ -7,13 +7,7 @@ import { HOUR, type Instant } from "./engine/dates";
 export type PolicyId = keyof typeof backtest.principal.politicas;
 export type PolicySummary = (typeof backtest.principal.politicas)["hoje"];
 
-export const POLICIES: readonly PolicyId[] = [
-  "hoje",
-  "versao_1",
-  "todo_dia",
-  "versao_2",
-  "melhor",
-];
+export const POLICIES: readonly PolicyId[] = ["hoje", "versao_1", "todo_dia", "versao_2", "melhor"];
 
 export const BACKTEST = backtest;
 
@@ -36,8 +30,8 @@ export const RUNS: readonly Run[] = log
     return { at: Date.parse(at.replace("Z", ":00Z")), trigger, result, cause } as Run;
   });
 
-/** Execuções seguintes, depois que a vigia terminou. */
-export const IDLE_RUNS = 66;
+/** Execuções seguintes, até 27/12/2026, depois que a vigia terminou. */
+export const IDLE_RUNS = 69;
 
 export interface Blackout {
   from: Instant;

@@ -8,8 +8,9 @@ import { FEES_CHECKED_ON } from "../engine/spec";
 import { summaryOf } from "../evidence";
 import { dayMonth, fill, integer } from "../format";
 import { useLocale } from "../i18n";
+import { AUTHOR } from "../i18n/signature";
 import { REPOSITORY, STACK, TESTS, repositoryFile } from "../project";
-import { CopyrightBand } from "./Signature";
+import { Authorship } from "./Signature";
 
 export function LimitsSection() {
   const { lang, copy } = useLocale();
@@ -32,6 +33,7 @@ export function NextStep({ trip, limits }: { trip: Trip; limits: Limits }) {
   const { next } = copy;
   const [copied, setCopied] = useState(false);
   const file = watchFile(trip, limits, lang, next.airport);
+  const [beforeLink, afterLink] = next.license.split("{link}");
   const less = integer(summaryOf("versao_2").pagou_menos, lang);
   return (
     <section class="band next" aria-labelledby="next-title">
@@ -50,6 +52,11 @@ export function NextStep({ trip, limits }: { trip: Trip; limits: Limits }) {
           </ol>
           <p>
             <a href={repositoryFile("docs/operacao.md")}>{next.guide}</a>
+          </p>
+          <p class="note">
+            {beforeLink}
+            <a href={AUTHOR.linkedin}>LinkedIn</a>
+            {afterLink}
           </p>
         </div>
         <figure class="file">
@@ -78,7 +85,7 @@ export function NextStep({ trip, limits }: { trip: Trip; limits: Limits }) {
 
 export function ProjectSheet() {
   const { copy } = useLocale();
-  const { sheet, evidence } = copy;
+  const { sheet } = copy;
   return (
     <section class="band sheet" aria-labelledby="sheet-title">
       <h2 id="sheet-title">{sheet.title}</h2>
@@ -88,7 +95,7 @@ export function ProjectSheet() {
         <Row label={sheet.rows.role} value={sheet.role} />
         <Row label={sheet.rows.stack} value={STACK.join(", ")} />
         <Row label={sheet.rows.data} value={sheet.data} />
-        <Row label={sheet.rows.tests} value={fill(evidence.tests.text, TESTS)} />
+        <Row label={sheet.rows.tests} value={fill(sheet.tests, TESTS)} />
         <div>
           <dt>{sheet.rows.code}</dt>
           <dd>
@@ -113,8 +120,7 @@ export function Footer() {
   const { copy } = useLocale();
   return (
     <footer class="foot">
-      <CopyrightBand />
-      <p class="foot-note">{copy.footer}</p>
+      <Authorship note={copy.footer} />
     </footer>
   );
 }

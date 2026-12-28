@@ -93,7 +93,7 @@ def test_frase_com_fatos_corretos_passa(sentence):
         ("Faltam 23 dias para o prazo.", "days"),
         ("O melhor em 40 leituras.", "readings"),
         ("A LATAM tem o menor preço.", "airline"),
-        ("Bom preço para Salvador.", "city"),
+        ("Bom preço para Manaus.", "city"),
         ("Melhor preço de abril.", "month"),
         ("Compre agora, vai subir.", "promise"),
         ("É o melhor preço possível.", "promise"),

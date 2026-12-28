@@ -13,6 +13,7 @@ node_modules/
 site/dist/
 site/.ssr/
 site/.vite/
+site/.vitest/
 site/test-results/
 site/playwright-report/
 

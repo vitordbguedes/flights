@@ -2,7 +2,9 @@
 
 Um agente que vigia o preço de uma passagem, soma a mala à tarifa e só chama no Telegram quando vale comprar.
 
-[Abrir o site](https://vitordbguedes.github.io/flights/)
+[Abrir o site](https://vitordbguedes.github.io/flights/) | [Arquitetura](docs/arquitetura.md) | [Decisões](docs/decisoes/README.md) | [Análise](docs/analise/README.md) | [Operação](docs/operacao.md)
+
+![O calendário de custo como relevo, ao lado do título do site](site/public/og.png)
 
 ## O problema
 
@@ -42,36 +44,31 @@ A versão 1 rodou no GitHub Actions entre novembro e dezembro de 2026, vigiando 
 | Sem cota, 11 execuções seguidas falharam e ninguém foi avisado. | 24 horas sem ler viram mensagem: ele diz que está cego e por quê. |
 | O modelo precisou de 9 a 15 tentativas por leitura para devolver o formato certo. | Decisão e aviso saem do código. O modelo é opcional e tem uma chance. |
 
-A versão 2 ainda não rodou com preço real. Na comparação com 2000 viagens simuladas, ela pagou em média 6,5% a menos que comprar no primeiro dia. Quem olhasse o calendário todo dia, sem falhar nenhum, pagaria 4,7% a menos. O ganho maior é não precisar olhar. A versão 1, neste mercado, não teria sido melhor que comprar na hora. 100 é o preço de quem compra no primeiro dia.
+A versão 2 ainda não rodou com preço real. Na comparação com 2.000 viagens simuladas, ela pagou em média 6,5% a menos que comprar no primeiro dia. Quem olhasse o calendário todo dia, sem falhar nenhum, pagaria 4,7% a menos. O ganho maior é não precisar olhar. A versão 1, neste mercado, não teria sido melhor que comprar na hora.
 
-O método, os cenários e o registro da versão 1 estão na análise do site. Os números saem de [`data/backtest/resultado.json`](data/backtest/resultado.json) e [`data/v1/registro.csv`](data/v1/registro.csv).
+O método, os cenários e o registro da versão 1 estão na [análise](docs/analise/README.md). Os números saem de [`data/backtest/resultado.json`](data/backtest/resultado.json) e [`data/v1/registro.csv`](data/v1/registro.csv).
 
 ## Como rodar
 
-O agente pede Python 3.12. O site pede Node 22.
+O agente usa Python 3.12 e [uv](https://docs.astral.sh/uv/). O site usa Node 22.
 
 ```sh
 # agente
-pip install -e .
-flights check                 # confere config/vigias.toml
-flights simulate              # uma vigia no mercado simulado, sem chave
-flights backtest              # refaz a comparação entre políticas
-pytest                        # testes do agente
+uv sync
+uv run flights check          # confere config/vigias.toml
+uv run flights simulate       # uma vigia no mercado simulado, sem chave
+uv run flights backtest       # refaz a comparação entre formas de comprar
+uv run pytest                 # testes do agente
 
 # site
 cd site
-npm install
+npm ci
 npm run dev                   # demonstração no navegador
 npm run typecheck && npm run lint && npm test && npm run build
+npm run e2e                   # testes no navegador, sobre o build
 ```
 
-Para vigiar uma viagem de verdade:
-
-1. Copie o repositório para um privado seu. Quem vê `config/vigias.toml` vê para onde e quando você vai.
-2. Cadastre `SERPAPI_KEY`, `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID` nos Secrets. `GEMINI_API_KEY` é opcional.
-3. Troque o conteúdo de `config/vigias.toml` pela sua viagem e ligue o workflow.
-
-`flights run` acorda o agente uma vez, com as chaves do ambiente.
+`uv run flights run` acorda o agente uma vez, com as chaves do ambiente. Para uma vigia de verdade, com chaves, Telegram e agendamento, siga o [guia de operação](docs/operacao.md). A viagem fica em um repositório privado: quem vê `config/vigias.toml` vê para onde e quando a pessoa vai.
 
 ## Onde está cada coisa
 
@@ -82,8 +79,9 @@ Para vigiar uma viagem de verdade:
 | `site/` | Demonstração em Preact, nos cinco idiomas |
 | `config/vigias.toml` | A vigia pública que o site mostra no modo real |
 | `data/` | Rotas, mercado simulado, backtest e o registro da versão 1 |
+| `docs/` | Arquitetura, decisões, análise e operação |
 | `tests/` | Testes do agente |
-| `tools/` | Rotas, mercado e os casos compartilhados |
+| `tools/` | Rotas, mercado, casos compartilhados e a memória do agente |
 
 O site lê o idioma de `?lang=`, depois de `localStorage vg-lang`, a mesma chave do portfólio.
 
@@ -97,6 +95,8 @@ O site lê o idioma de `?lang=`, depois de `localStorage vg-lang`, a mesma chave
 
 ## Autoria
 
-Problema, regra de decisão, produto e validação são de Vitor Guedes. O código foi construído com Claude Code.
+Problema, regra de decisão, produto e validação são de Vitor Guedes. O código foi construído com agentes de IA.
 
-A assinatura do site usa a fonte Instrument Serif, sob a SIL Open Font License 1.1 (`site/src/fonts/OFL.txt`).
+O código está público para leitura e avaliação. Copiar, modificar, distribuir ou usar comercialmente depende de autorização por escrito: ver [LICENSE](LICENSE). Fontes, bibliotecas e bases de terceiros mantêm o crédito e a licença delas: ver [TERCEIROS.md](TERCEIROS.md).
+
+© 2026 Vitor Guedes. Todos os direitos reservados.

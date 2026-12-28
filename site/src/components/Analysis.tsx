@@ -7,7 +7,7 @@ import type { ComponentChildren } from "preact";
 import { useState } from "preact/hooks";
 import { MESSAGES } from "../engine/spec";
 import { BACKTEST, IDLE_RUNS, RUNS, type PolicyId } from "../evidence";
-import { clock, dayMonth, decimal, fill, integer, localDay } from "../format";
+import { clock, dayMonth, decimal, fill, integer, localDay, signed } from "../format";
 import { useLocale } from "../i18n";
 import { repositoryFile } from "../project";
 import { PolicyRanges } from "./PolicyRanges";
@@ -118,7 +118,7 @@ function Calibration() {
     return `${show(row.referencia)} (${show(row.menor)} / ${show(row.maior)})`;
   };
   return (
-    <div class="scroll wide-table">
+    <div class="scroll wide-table" tabIndex={0}>
       <table class="data">
         <thead>
           <tr>
@@ -155,8 +155,8 @@ function Scenarios() {
     <div class="subpart">
       <h3>{text.scenarios}</h3>
       <p class="lead">{fill(text.scenarioText, { n: integer(BACKTEST.cenarios_viagens, lang) })}</p>
-      <div class="scroll wide-table">
-        <table class="data">
+      <div class="scroll wide-table" tabIndex={0}>
+        <table class="data data-even">
           <thead>
             <tr>
               <td />
@@ -212,7 +212,7 @@ function Parameters() {
         <span>
           {[-1, 0, 1, 2, 3].map((mark) => (
             <i key={mark} style={{ left: place(mark) }}>
-              {mark > 0 ? `+${mark}` : mark}
+              {signed(mark, lang, 0)}
             </i>
           ))}
         </span>
@@ -233,10 +233,7 @@ function Parameters() {
               />
               <i class="params-dot" style={{ left: place(gap) }} />
             </span>
-            <span>
-              {gap > 0 ? "+" : ""}
-              {decimal(gap, lang, 2)}
-            </span>
+            <span>{signed(gap, lang, 2)}</span>
           </li>
         ))}
       </ul>
