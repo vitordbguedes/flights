@@ -262,6 +262,17 @@ th {
   color: var(--ink-soft);
 }
 
+/* Texto corrido justificado, com hifenização no idioma da página. */
+.hero-text > p:first-child,
+.hero > p,
+.relief figcaption,
+.lead,
+.reading,
+.plain li {
+  text-align: justify;
+  hyphens: auto;
+}
+
 /* Carta: o produto inteiro dentro de um quadro só */
 
 .plate {
