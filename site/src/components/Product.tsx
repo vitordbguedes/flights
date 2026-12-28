@@ -24,6 +24,7 @@ import { LimitsSection, NextStep, ProjectSheet } from "./Closing";
 import { DecisionPanel } from "./DecisionPanel";
 import { DecisionPath } from "./DecisionPath";
 import { Evidence } from "./Evidence";
+import { FareRelief } from "./FareRelief";
 import { Live } from "./Live";
 import { Timeline } from "./Timeline";
 import { Writer } from "./Writer";
@@ -92,12 +93,20 @@ export function Product({ today }: { today: Day }) {
 
   return (
     <main id="produto">
-      <header class="hero">
+      <header class="hero hero-model">
         <h1>{copy.hero.title}</h1>
-        <div>
+        <div class="hero-text">
           <p>{copy.hero.text}</p>
           <p class="note">{copy.hero.note}</p>
         </div>
+        <FareRelief
+          watch={watch}
+          seed={seed}
+          today={today}
+          checks={checks}
+          index={index}
+          domain={domain}
+        />
       </header>
       <div class="plate">
         <Briefing
