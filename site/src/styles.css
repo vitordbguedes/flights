@@ -208,6 +208,60 @@ th {
   color: var(--ink-soft);
 }
 
+/* Maquete do calendário na abertura */
+
+.hero-model {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas:
+    "title model"
+    "text model";
+  align-items: start;
+  row-gap: 14px;
+}
+
+.hero-model h1 {
+  grid-area: title;
+  align-self: end;
+}
+
+.hero-model .hero-text {
+  grid-area: text;
+}
+
+.relief {
+  --relief-board: #f7f9f4;
+  --relief-side: #c6d0c6;
+  --relief-edge: #aab5ab;
+  --relief-grid: #b9c3b9;
+  --relief-words: #4b5653;
+  --relief-low: #e4eadf;
+  --relief-high: #6b7771;
+  --relief-shadow: rgb(18 24 26 / 0.13);
+  grid-area: model;
+  min-width: 0;
+}
+
+.relief-stage {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  touch-action: pan-y;
+}
+
+.relief-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.relief figcaption {
+  margin-top: 6px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
 /* Carta: o produto inteiro dentro de um quadro só */
 
 .plate {
@@ -1397,6 +1451,17 @@ th {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     padding: 18px var(--gutter) 16px;
+  }
+
+  .hero-model {
+    grid-template-areas:
+      "title"
+      "model"
+      "text";
+  }
+
+  .relief-stage {
+    aspect-ratio: 16 / 9;
   }
 
   .plate {

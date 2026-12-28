@@ -22,6 +22,14 @@ export const es: Copy = {
     text: "FlightS vigila el viaje que describes, suma la maleta a la tarifa y te avisa por Telegram solo cuando el precio pasa cinco filtros. El resto del tiempo se queda callado y registra el motivo.",
     note: "Demostración con precios simulados a partir de la tarifa media de cada ruta según la ANAC. Cambia cualquier campo.",
   },
+  relief: {
+    caption:
+      "El calendario de costo como maqueta. Cada día de ida es una columna, cada día de vigilancia es una fila y, cuanto más caro, más alto. El frente es la lectura que se muestra abajo, el alfiler marca la fecha elegida y el magenta, lo que cabe en la meta. Precios simulados; entre un día y otro el relieve está interpolado.",
+    label:
+      "Maqueta del costo: {departs} fechas de ida en {days} días de vigilancia. En la lectura del {when}, la fecha marcada es {depart}, por {total}.",
+    depart: "fecha de ida",
+    watched: "días de vigilancia",
+  },
   brief: {
     label: "Viaje vigilado",
     summary: "Cambiar el viaje",

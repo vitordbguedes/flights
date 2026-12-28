@@ -22,6 +22,14 @@ export const en: Copy = {
     text: "FlightS watches the trip you describe, adds the bag to the fare and pings you on Telegram only when the price clears five gates. The rest of the time it stays quiet and logs why.",
     note: "Demo with simulated prices built on each route's average fare from ANAC. Change any field.",
   },
+  relief: {
+    caption:
+      "The cost calendar as a scale model. Each departure day is a column, each day of watching is a row, and the pricier it is, the higher. The front edge is the reading shown below, the pin marks the chosen date and magenta is what fits the target. Simulated prices; between one day and the next the terrain is interpolated.",
+    label:
+      "Cost model: {departs} departure dates over {days} days of watching. In the reading from {when}, the marked date is {depart}, at {total}.",
+    depart: "departure date",
+    watched: "days of watching",
+  },
   brief: {
     label: "Watched trip",
     summary: "Change the trip",

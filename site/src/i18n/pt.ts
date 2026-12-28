@@ -20,6 +20,14 @@ export const pt = {
     text: "O FlightS vigia a viagem que você descreve, soma a mala à tarifa e chama no Telegram só quando o preço passa por cinco travas. No resto do tempo ele fica quieto e registra o motivo.",
     note: "Demonstração com preços simulados sobre a tarifa média de cada rota na ANAC. Mude qualquer campo.",
   },
+  relief: {
+    caption:
+      "O calendário de custo como maquete. Cada dia de ida é uma coluna, cada dia de vigia é uma fileira e, quanto mais caro, mais alto. A frente é a leitura mostrada abaixo, o alfinete marca a data escolhida e o magenta, o que cabe na meta. Preços simulados; entre um dia e outro o relevo é interpolado.",
+    label:
+      "Maquete do custo: {departs} datas de ida em {days} dias de vigia. Na leitura de {when}, a data marcada é {depart}, por {total}.",
+    depart: "data de ida",
+    watched: "dias de vigia",
+  },
   brief: {
     label: "Viagem vigiada",
     summary: "Mudar a viagem",

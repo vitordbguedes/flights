@@ -20,12 +20,14 @@
   "dependencies": {
     "@fontsource/b612": "^6.0.0",
     "@fontsource/b612-mono": "^6.0.0",
+    "d3-contour": "^4.0.3",
     "preact": "^11.3.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
+    "@types/d3-contour": "^3.0.6",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "preact-render-to-string": "^6.8.4",
