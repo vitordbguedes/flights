@@ -3,6 +3,23 @@
  * O magenta é o que chega até a pessoa: datas na meta, avisos e o caminho que terminou em aviso.
  */
 
+/* Assinatura do autor: Instrument Serif (SIL OFL 1.1, ver fonts/OFL.txt). */
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --paper: #e8ece5;
   --plate: #f7f9f4;
@@ -12,9 +29,11 @@
   --hair: #c3ccc3;
   --fill: #c6d0c6;
   --accent: #b4006e;
+  --seal: #2340ff;
 
   --text: "B612", Verdana, sans-serif;
   --code: "B612 Mono", "DejaVu Sans Mono", monospace;
+  --signature: "Instrument Serif", Georgia, "Times New Roman", serif;
 
   --gutter: clamp(16px, 2.8vw, 40px);
   --rule: 1.5px solid var(--ink);
@@ -96,6 +115,28 @@ table {
 th {
   text-align: left;
   font-weight: 400;
+}
+
+.sig-mark {
+  font-family: var(--signature);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.sig-mark i {
+  font-style: italic;
+  margin-right: 0.02em;
+}
+
+.sig-mark sup {
+  position: relative;
+  top: 0.15em;
+  margin-left: 1px;
+  font-size: 0.45em;
+  line-height: 1;
+  vertical-align: top;
+  color: var(--seal);
 }
 
 .visually-hidden {
@@ -219,9 +260,28 @@ th {
   row-gap: 14px;
 }
 
-.hero-model h1 {
+.hero-model .hero-title {
   grid-area: title;
   align-self: end;
+}
+
+.byline {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 22px;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.byline .sig-mark {
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.byline:hover .sig-mark,
+.copyright-seal:hover .sig-mark {
+  color: var(--seal);
 }
 
 .hero-model .hero-text {
@@ -1412,7 +1472,45 @@ th {
 .foot {
   padding: 26px var(--gutter) 40px;
   font-size: 13.5px;
+}
+
+.copyright-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 24px;
+}
+
+.copyright-seal {
+  font-size: 26px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.copyright-line {
+  flex: 1 1 32ch;
+}
+
+.copyright-links {
+  display: flex;
+  gap: 20px;
+}
+
+.copyright-links a {
+  text-decoration: none;
+}
+
+.copyright-links a:hover {
+  text-decoration: underline;
+}
+
+.foot-note {
   max-width: 110ch;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hair);
+  font-size: 13px;
+  color: var(--ink-soft);
 }
 
 /* Telas menores */

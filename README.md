@@ -98,3 +98,5 @@ O site lê o idioma de `?lang=`, depois de `localStorage vg-lang`, a mesma chave
 ## Autoria
 
 Problema, regra de decisão, produto e validação são de Vitor Guedes. O código foi construído com Claude Code.
+
+A assinatura do site usa a fonte Instrument Serif, sob a SIL Open Font License 1.1 (`site/src/fonts/OFL.txt`).
