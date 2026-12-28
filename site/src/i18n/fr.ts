@@ -296,6 +296,7 @@ export const fr: Copy = {
   },
   sheet: {
     title: "Fiche du projet",
+    others: "Polices, bibliothèques et licences",
     rows: {
       state: "État",
       period: "Période",
@@ -304,6 +305,7 @@ export const fr: Copy = {
       data: "Données",
       tests: "Tests",
       code: "Code",
+      others: "Tiers",
     },
     state:
       "MVP. La version 1 a tourné avec des prix réels ; la version 2 est prête à être lancée avec les clés de la personne qui l'utilise.",

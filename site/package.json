@@ -16,6 +16,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "e2e": "playwright test",
+    "share-image": "node scripts/share-image.mjs",
     "seeds": "vite build --ssr scripts/pick-seeds.ts --outDir .ssr --emptyOutDir --logLevel warn && node .ssr/pick-seeds.js"
   },
   "dependencies": {

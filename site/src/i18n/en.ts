@@ -295,6 +295,7 @@ export const en: Copy = {
   },
   sheet: {
     title: "Project sheet",
+    others: "Fonts, libraries and licences",
     rows: {
       state: "Status",
       period: "Period",
@@ -303,6 +304,7 @@ export const en: Copy = {
       data: "Data",
       tests: "Tests",
       code: "Code",
+      others: "Third parties",
     },
     state:
       "MVP. Version 1 ran with real prices; version 2 is ready to turn on with the user's own keys.",

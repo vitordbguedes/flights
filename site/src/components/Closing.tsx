@@ -102,6 +102,12 @@ export function ProjectSheet() {
             <a href={REPOSITORY}>{REPOSITORY.replace("https://", "")}</a>
           </dd>
         </div>
+        <div>
+          <dt>{sheet.rows.others}</dt>
+          <dd>
+            <a href="./licencas.txt">{sheet.others}</a>
+          </dd>
+        </div>
       </dl>
     </section>
   );

@@ -4,7 +4,7 @@ Um agente que vigia o preço de uma passagem, soma a mala à tarifa e só chama 
 
 [Abrir o site](https://vitordbguedes.github.io/flights/) | [Arquitetura](docs/arquitetura.md) | [Decisões](docs/decisoes/README.md) | [Análise](docs/analise/README.md) | [Operação](docs/operacao.md)
 
-![O calendário de custo como relevo, ao lado do título do site](site/public/og.png)
+![O calendário de custo como relevo, ao lado do título do site](site/public/og.jpg)
 
 ## O problema
 

@@ -293,6 +293,7 @@ export const pt = {
   },
   sheet: {
     title: "Ficha do projeto",
+    others: "Fontes, bibliotecas e licenças",
     rows: {
       state: "Estado",
       period: "Período",
@@ -301,6 +302,7 @@ export const pt = {
       data: "Dados",
       tests: "Testes",
       code: "Código",
+      others: "Terceiros",
     },
     state:
       "MVP. A versão 1 rodou com preço real; a versão 2 está pronta para ligar com as chaves de quem usa.",
