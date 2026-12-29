@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "preact/hooks";
 import { Analysis } from "./components/Analysis";
 import { Footer } from "./components/Closing";
+import { OwnWatch } from "./components/OwnWatch";
 import { Product } from "./components/Product";
 import { TopBar } from "./components/TopBar";
 import type { Day } from "./engine/dates";
@@ -13,8 +14,16 @@ interface Props {
   initialHash: string;
 }
 
-const pageOf = (hash: string): "product" | "analysis" =>
-  hash.startsWith("#analise") ? "analysis" : "product";
+export type Page = "product" | "analysis" | "own";
+
+const pageOf = (hash: string): Page =>
+  hash.startsWith("#analise") ? "analysis" : hash === "#minha-viagem" ? "own" : "product";
+
+const ANCHOR: Readonly<Record<Page, string>> = {
+  product: "#produto",
+  analysis: "#analise",
+  own: "#minha-viagem",
+};
 
 export function App({ today, initialLang, initialHash }: Props) {
   const [lang, setLang] = useState(initialLang);
@@ -45,7 +54,7 @@ export function App({ today, initialLang, initialHash }: Props) {
 
   return (
     <LocaleContext.Provider value={locale}>
-      <a class="skip" href={page === "analysis" ? "#analise" : "#produto"}>
+      <a class="skip" href={ANCHOR[page]}>
         {locale.copy.skip}
       </a>
       <TopBar
@@ -55,7 +64,9 @@ export function App({ today, initialLang, initialHash }: Props) {
           rememberLanguage(next);
         }}
       />
-      {page === "analysis" ? <Analysis /> : <Product today={today} />}
+      {page === "analysis" && <Analysis />}
+      {page === "own" && <OwnWatch today={today} />}
+      {page === "product" && <Product today={today} />}
       <Footer />
     </LocaleContext.Provider>
   );

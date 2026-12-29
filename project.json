@@ -15,11 +15,11 @@
   "repo_publico": true,
   "dados": "simulados",
   "dados_nota": {
-    "pt": "Preços simulados na demonstração e na comparação, com tarifa média real da ANAC. Reais no registro da versão 1.",
-    "en": "Simulated prices in the demo and in the comparison, on top of real average fares from ANAC. Real in the version 1 log.",
-    "es": "Precios simulados en la demostración y en la comparación, con tarifa media real de la ANAC. Reales en el registro de la versión 1.",
-    "it": "Prezzi simulati nella dimostrazione e nel confronto, con tariffa media reale dell'ANAC. Reali nel registro della versione 1.",
-    "fr": "Prix simulés dans la démonstration et la comparaison, avec le tarif moyen réel de l'ANAC. Réels dans le journal de la version 1."
+    "pt": "Preços simulados na demonstração e na comparação, com tarifa média real da ANAC. Reais no registro da versão 1. Em Minha viagem, os preços são os que a pessoa informa.",
+    "en": "Simulated prices in the demo and in the comparison, on top of real average fares from ANAC. Real in the version 1 log. In My trip, the prices are the ones the person enters.",
+    "es": "Precios simulados en la demostración y en la comparación, con tarifa media real de la ANAC. Reales en el registro de la versión 1. En Mi viaje, los precios son los que informa la persona.",
+    "it": "Prezzi simulati nella dimostrazione e nel confronto, con tariffa media reale dell'ANAC. Reali nel registro della versione 1. In Il mio viaggio, i prezzi sono quelli inseriti dalla persona.",
+    "fr": "Prix simulés dans la démonstration et la comparaison, avec le tarif moyen réel de l'ANAC. Réels dans le journal de la version 1. Dans Mon voyage, les prix sont ceux que la personne saisit."
   },
   "numeros": [
     {

@@ -12,7 +12,6 @@ import { useLocale } from "../i18n";
 import { repositoryFile } from "../project";
 import { PolicyRanges } from "./PolicyRanges";
 import { RunLog } from "./RunLog";
-import { ByLine } from "./Signature";
 
 export function Analysis() {
   const { lang, copy } = useLocale();
@@ -22,7 +21,6 @@ export function Analysis() {
       <header class="hero">
         <div class="hero-title">
           <h1>{analysis.title}</h1>
-          <ByLine />
         </div>
         <p>{analysis.text}</p>
       </header>

@@ -12,22 +12,25 @@ interface Props {
   check: Check;
   number: number;
   total: number;
+  /** Textos de quem usa a própria viagem, no lugar dos textos do agente. */
+  words?: { reading: string; alert: string; silence: string; message: string; noMessage: string };
 }
 
 const ORDER: readonly GateId[] = ["reading", "ceiling", "reason", "novelty", "confirmed"];
 
-export function DecisionPanel({ check, number, total }: Props) {
+export function DecisionPanel({ check, number, total, words }: Props) {
   const { lang, copy } = useLocale();
   const text = copy.decision;
   const { outcome } = check.reading;
+  const heading = (outcome === "blind" ? null : words?.[outcome]) ?? text[outcome];
   return (
     <section class="decision" aria-labelledby="decision-title" data-outcome={outcome}>
       <header class="decision-head">
         <p>
-          {fill(text.reading, { n: number, total })}
+          {fill(words?.reading ?? text.reading, { n: number, total })}
           <time dateTime={new Date(check.at).toISOString()}>{moment(check.at, lang)}</time>
         </p>
-        <h2 id="decision-title">{text[outcome]}</h2>
+        <h2 id="decision-title">{heading}</h2>
         <p class="decision-why">{explain(check, text)}</p>
       </header>
       <table class="gates">
@@ -46,9 +49,14 @@ export function DecisionPanel({ check, number, total }: Props) {
         </tbody>
       </table>
       {check.facts ? (
-        <TelegramMessage title={text.message} message={compose({ ...check.facts, lang })} />
+        <TelegramMessage
+          title={words?.message ?? text.message}
+          message={compose({ ...check.facts, lang })}
+        />
       ) : (
-        <p class="no-message">{outcome === "blind" ? text.blindMessage : text.noMessage}</p>
+        <p class="no-message">
+          {outcome === "blind" ? text.blindMessage : (words?.noMessage ?? text.noMessage)}
+        </p>
       )}
     </section>
   );

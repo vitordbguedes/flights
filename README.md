@@ -48,6 +48,12 @@ A versão 2 ainda não rodou com preço real. Na comparação com 2.000 viagens 
 
 O método, os cenários e o registro da versão 1 estão na [análise](docs/analise/README.md). Os números saem de [`data/backtest/resultado.json`](data/backtest/resultado.json) e [`data/v1/registro.csv`](data/v1/registro.csv).
 
+## Usar na sua viagem
+
+Em [Minha viagem](https://vitordbguedes.github.io/flights/#minha-viagem), informe a rota e as datas e anote os preços que encontrar. O site soma a mala, aplica as mesmas cinco travas do agente e diz se vale comprar ou esperar. Os dados ficam só no navegador. O cálculo está em [`site/src/own.ts`](site/src/own.ts).
+
+Quem busca o preço é a pessoa: um site sem servidor não pode guardar a chave da fonte. Para o preço chegar sozinho, ligue o agente pelo [guia de operação](docs/operacao.md).
+
 ## Como rodar
 
 O agente usa Python 3.12 e [uv](https://docs.astral.sh/uv/). O site usa Node 22.

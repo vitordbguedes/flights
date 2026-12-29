@@ -1,14 +1,15 @@
+import { OWN } from "./own";
 import type { Copy } from "./pt";
 
 export const fr: Copy = {
   meta: {
-    title: "FlightS, par Vitor Guedes",
+    title: "FlightS : quand acheter son vol",
     description:
       "Un agent qui surveille le prix d'un vol, calcule le coût avec bagage et n'alerte que lorsqu'il vaut la peine d'acheter.",
   },
   skip: "Aller au contenu",
   nav: {
-    back: "Vitor Guedes",
+    back: "Portfolio",
     backHint: "Retour au portfolio",
     decision: "Comment il décide",
     evidence: "Preuves",
@@ -30,6 +31,7 @@ export const fr: Copy = {
     depart: "date de départ",
     watched: "jours de surveillance",
   },
+  own: OWN.fr,
   brief: {
     label: "Voyage surveillé",
     summary: "Modifier le voyage",
@@ -414,5 +416,5 @@ export const fr: Copy = {
     anacSource: "ANAC, tarifs aériens intérieurs, dans le jeu voos-em-numeros (MIT)",
   },
   footer:
-    "Projet original de Vitor Guedes. Construit avec des agents d'IA ; la règle métier, les choix de produit et la validation sont de moi.",
+    "Projet original. Construit avec des agents d'IA ; la règle métier, les choix de produit et la validation sont de moi.",
 };

@@ -16,7 +16,7 @@ await page.goto(address);
 await page.evaluate(() => document.fonts.ready);
 await page.addStyleTag({
   content: `
-    .topbar, .plate, .hero .note, .hero figcaption { display: none; }
+    .topbar, .plate, .call, .hero .note, .hero figcaption { display: none; }
     .hero { min-height: 630px; align-content: center; }
     .hero h1 { font-size: 54px; }
     .hero-title::before { content: "FlightS"; display: block; margin-bottom: 18px; font-size: 26px; font-weight: 700; }

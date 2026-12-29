@@ -81,8 +81,7 @@ describe.each(LANGUAGES)("copy %s", (lang) => {
 
 describe.each(LANGUAGES)("signature %s", (lang) => {
   it("carries the name and the copyright of the author", () => {
-    const { copyright, project } = SIGNATURE[lang];
+    const { copyright } = SIGNATURE[lang];
     expect(copyright).toMatch(/^© 2026 Vitor Guedes\. \S/);
-    expect(project).toMatch(/ Vitor Guedes$/);
   });
 });

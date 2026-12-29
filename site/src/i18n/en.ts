@@ -1,14 +1,15 @@
+import { OWN } from "./own";
 import type { Copy } from "./pt";
 
 export const en: Copy = {
   meta: {
-    title: "FlightS, by Vitor Guedes",
+    title: "FlightS: when a flight is worth buying",
     description:
       "An agent that watches the price of a flight, works out the cost with a bag and only pings you when it is worth buying.",
   },
   skip: "Skip to content",
   nav: {
-    back: "Vitor Guedes",
+    back: "Portfolio",
     backHint: "Back to the portfolio",
     decision: "How it decides",
     evidence: "Evidence",
@@ -30,6 +31,7 @@ export const en: Copy = {
     depart: "departure date",
     watched: "days of watching",
   },
+  own: OWN.en,
   brief: {
     label: "Watched trip",
     summary: "Change the trip",
@@ -403,5 +405,5 @@ export const en: Copy = {
     anacSource: "ANAC, domestic airfares, in the voos-em-numeros dataset (MIT)",
   },
   footer:
-    "A personal project by Vitor Guedes. Built with AI agents; the business rule, the product decisions and the validation are mine.",
+    "A personal project. Built with AI agents; the business rule, the product decisions and the validation are mine.",
 };

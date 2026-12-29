@@ -1,9 +1,10 @@
 import { LANGUAGES, type Lang } from "../engine/spec";
 import { LANGUAGE_NAMES, portfolioUrl, useLocale } from "../i18n";
+import type { Page } from "../app";
 import { REPOSITORY } from "../project";
 
 interface Props {
-  page: "product" | "analysis";
+  page: Page;
   onLanguage: (lang: Lang) => void;
 }
 
@@ -21,6 +22,7 @@ export function TopBar({ page, onLanguage }: Props) {
       <nav class="topbar-nav" aria-label="FlightS">
         {page === "product" ? (
           <>
+            <a href="#minha-viagem">{copy.own.nav}</a>
             <a href="#decisao">{nav.decision}</a>
             <a href="#evidencia">{nav.evidence}</a>
             <a href="#analise">{nav.analysis}</a>

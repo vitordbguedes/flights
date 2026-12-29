@@ -1,5 +1,15 @@
 # Mudanças
 
+## 2.2.0, 29 de dezembro de 2026
+
+O FlightS passa a servir para a viagem de quem acessa.
+
+- **Minha viagem.** A pessoa informa a viagem e anota os preços que encontrou. As mesmas cinco travas dizem se vale comprar ou esperar, e a partir de que valor um preço vira aviso. Vale para qualquer rota, com preços em reais.
+- **Continuar vigiando.** Busca do Google Flights já preenchida, lembrete diário para a agenda, planilha e o arquivo pronto para ligar o agente.
+- **Privacidade.** Os dados ficam no navegador da pessoa. Nada é enviado.
+- **Exemplo.** Uma vigia simulada, marcada como simulada, para testar sem ter preços.
+- **Autoria.** Símbolo novo, com o nome completo só no rodapé.
+
 ## 2.1.0, 28 de dezembro de 2026
 
 Do protótipo para o produto publicado.

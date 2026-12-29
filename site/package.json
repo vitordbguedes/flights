@@ -1,7 +1,7 @@
 {
   "name": "flights-site",
   "private": true,
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Site do FlightS: a mesma regra do agente, rodando no navegador.",
   "type": "module",
   "engines": {

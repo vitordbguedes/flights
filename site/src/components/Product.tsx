@@ -26,7 +26,6 @@ import { DecisionPath } from "./DecisionPath";
 import { Evidence } from "./Evidence";
 import { FareRelief } from "./FareRelief";
 import { Live } from "./Live";
-import { ByLine } from "./Signature";
 import { Timeline } from "./Timeline";
 import { Writer } from "./Writer";
 
@@ -97,10 +96,12 @@ export function Product({ today }: { today: Day }) {
       <header class="hero">
         <div class="hero-title">
           <h1>{copy.hero.title}</h1>
-          <ByLine />
         </div>
         <div class="hero-text">
           <p>{copy.hero.text}</p>
+          <a class="call" href="#minha-viagem">
+            {copy.own.call}
+          </a>
           <p class="note">{copy.hero.note}</p>
         </div>
         <FareRelief

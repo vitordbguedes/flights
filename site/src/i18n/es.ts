@@ -1,14 +1,15 @@
+import { OWN } from "./own";
 import type { Copy } from "./pt";
 
 export const es: Copy = {
   meta: {
-    title: "FlightS, por Vitor Guedes",
+    title: "FlightS: cuándo conviene comprar el pasaje",
     description:
       "Un agente que vigila el precio de un pasaje, calcula el costo con maleta y solo avisa cuando vale la pena comprar.",
   },
   skip: "Saltar al contenido",
   nav: {
-    back: "Vitor Guedes",
+    back: "Portafolio",
     backHint: "Volver al portafolio",
     decision: "Cómo decide",
     evidence: "Evidencia",
@@ -30,6 +31,7 @@ export const es: Copy = {
     depart: "fecha de ida",
     watched: "días de vigilancia",
   },
+  own: OWN.es,
   brief: {
     label: "Viaje vigilado",
     summary: "Cambiar el viaje",
@@ -407,5 +409,5 @@ export const es: Copy = {
     anacSource: "ANAC, tarifas aéreas nacionales, en el agregado voos-em-numeros (MIT)",
   },
   footer:
-    "Proyecto propio de Vitor Guedes. Hecho con agentes de IA; la regla de negocio, la decisión de producto y la validación son mías.",
+    "Proyecto propio. Hecho con agentes de IA; la regla de negocio, la decisión de producto y la validación son mías.",
 };
