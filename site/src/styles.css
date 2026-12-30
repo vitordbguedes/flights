@@ -2393,17 +2393,23 @@ th {
     margin: 0 calc(-1 * var(--gutter));
     padding: 0 var(--gutter);
     border-top: 1px solid var(--night-hair);
-    overflow-x: auto;
-    white-space: nowrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar-nav {
+    justify-content: space-between;
+    gap: 0 9px;
+    font-size: 13px;
+  }
+
+  .topbar-nav-code {
+    margin-left: 0;
   }
 }
 
 @media (max-width: 370px) {
-  .topbar-nav {
-    gap: 0 13px;
-    font-size: 13px;
-  }
-
   /* Uma data inteira não cabe em meia tela. */
   .own-fields,
   .brief-fields {
