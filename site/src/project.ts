@@ -15,4 +15,4 @@ export const STACK = [
 ] as const;
 
 /** Conferido por `tools/check_project.py` contra as suítes de teste. */
-export const TESTS = { python: 246, shared: 87, browser: 96 } as const;
+export const TESTS = { python: 246, shared: 87, browser: 98 } as const;

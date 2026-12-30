@@ -91,3 +91,19 @@ test("a meta muda com o toque", async ({ page }) => {
   await expect.poll(() => handle.getAttribute("aria-valuenow")).not.toBe(before);
   await handle.dispatchEvent("pointerup", { ...touch, clientY: y - 14 });
 });
+
+test("nenhuma barra encosta no número do dia", async ({ page }) => {
+  await open(page);
+  const touching = await page.evaluate(
+    () =>
+      [...document.querySelectorAll(".week")].filter((week) => {
+        const plot = week.querySelector(".week-plot")?.getBoundingClientRect().top ?? 0;
+        return [...week.querySelectorAll(".week-labels i")].some((day) => {
+          const box = day.getBoundingClientRect();
+          // A letra ocupa os 12 px do meio da linha.
+          return (box.top + box.bottom) / 2 + 6 > plot;
+        });
+      }).length,
+  );
+  expect(touching).toBe(0);
+});

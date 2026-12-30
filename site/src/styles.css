@@ -1673,7 +1673,7 @@ th {
 
   /* O dia ganha uma faixa própria em cima e deixa a linha de baixo só para o preço. */
   .week {
-    padding-top: 13px;
+    padding-top: 17px;
   }
 
   .week-plot {
@@ -1688,15 +1688,15 @@ th {
   }
 
   .target-handle {
-    margin-top: 13px;
+    margin-top: 17px;
   }
 
   .week-labels i,
   .week-labels [data-under="true"] i {
     position: absolute;
     min-width: 0;
-    transform: translateY(calc(-1 * var(--week-height) - 14px));
-    font-size: 11px;
+    transform: translateY(calc(-1 * var(--week-height) - 18px));
+    font-size: 12px;
     font-weight: 400;
     color: var(--ink-soft);
     pointer-events: none;
