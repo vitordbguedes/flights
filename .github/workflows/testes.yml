@@ -55,7 +55,7 @@ jobs:
       - name: Testes do motor em TypeScript
         run: npm test
       - run: npm run build
-      - run: npx playwright install --with-deps chromium-headless-shell
+      - run: npx playwright install --with-deps chromium-headless-shell webkit firefox
       - name: Testes no navegador, sobre o build
         run: npm run e2e
       - name: Números de teste que o site publica

@@ -1,7 +1,7 @@
 /** A faixa de dados da viagem, como o cabeçalho de uma carta de aproximação. */
 
 import type { ComponentChildren } from "preact";
-import { useMemo, useState } from "preact/hooks";
+import { useEffect, useMemo, useState } from "preact/hooks";
 import { MAX_WINDOW_DAYS, type Limits, type Trip } from "../demo";
 import { formatDay, parseDay, type Day } from "../engine/dates";
 import { MESSAGES, ROUTES, cityName, hasRoute } from "../engine/spec";
@@ -16,9 +16,10 @@ interface Props {
   onLimits: (limits: Limits) => void;
 }
 
+const WIDE = "(min-width: 721px)";
+
 /** No celular a faixa começa fechada, para o calendário caber na primeira tela. */
-const startsOpen = (): boolean =>
-  typeof matchMedia === "undefined" || matchMedia("(min-width: 721px)").matches;
+const startsOpen = (): boolean => typeof matchMedia === "undefined" || matchMedia(WIDE).matches;
 
 const STAYS = [2, 3, 4, 5, 7, 10, 14, 21];
 
@@ -38,7 +39,18 @@ function Field({ label, children }: { label: string; children: ComponentChildren
 export function Briefing({ trip, limits, today, onTrip, onLimits }: Props) {
   const { lang, copy } = useLocale();
   const { brief } = copy;
-  const [open] = useState(startsOpen);
+  const [open, setOpen] = useState(startsOpen);
+  // Ao girar o aparelho a faixa larga não tem botão para abrir: ela precisa abrir sozinha.
+  useEffect(() => {
+    const wide = matchMedia(WIDE);
+    const onTurn = () => {
+      setOpen(wide.matches);
+    };
+    wide.addEventListener("change", onTurn);
+    return () => {
+      wide.removeEventListener("change", onTurn);
+    };
+  }, []);
   const reachable = useMemo(
     () => cities.filter((code) => hasRoute(trip.origin, code)),
     [trip.origin],
@@ -72,7 +84,13 @@ export function Briefing({ trip, limits, today, onTrip, onLimits }: Props) {
   };
 
   return (
-    <details class="brief" open={open}>
+    <details
+      class="brief"
+      open={open}
+      onToggle={(event) => {
+        setOpen(event.currentTarget.open);
+      }}
+    >
       <summary class="brief-summary">
         <strong>
           {cityName(trip.origin)}, {cityName(trip.destination)}

@@ -30,6 +30,9 @@ export function TopBar({ page, onLanguage }: Props) {
         ) : (
           <a href="#produto">{nav.home}</a>
         )}
+        <a class="topbar-nav-code" href={REPOSITORY}>
+          {nav.code}
+        </a>
       </nav>
       <nav class="topbar-lang" aria-label={nav.language}>
         {LANGUAGES.map((code) => (

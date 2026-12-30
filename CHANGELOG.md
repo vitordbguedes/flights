@@ -1,5 +1,11 @@
 # Mudanças
 
+## 2.3.0, 30 de dezembro de 2026
+
+- **Celular.** Menu completo no topo, alvos com tamanho para o dedo, campos que não aproximam a tela no iPhone e margem para o recorte da câmera. As três páginas cabem em pé e deitadas, de 320 a 1024 px.
+- **Correção.** Ao girar o aparelho, os campos da viagem não somem mais.
+- **Navegadores.** Os testes passam a rodar também nos motores do Safari e do Firefox.
+
 ## 2.2.1, 30 de dezembro de 2026
 
 - Símbolo final do autor, "Duas peças", no rodapé, no ícone da guia e na imagem de compartilhamento.

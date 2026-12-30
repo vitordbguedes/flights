@@ -23,7 +23,12 @@
   --text: "B612", Verdana, sans-serif;
   --code: "B612 Mono", "DejaVu Sans Mono", monospace;
 
-  --gutter: clamp(16px, 2.8vw, 40px);
+  /* Deitado, o recorte da câmera fica de um dos lados. */
+  --gutter: max(
+    clamp(16px, 2.8vw, 40px),
+    env(safe-area-inset-left, 0px),
+    env(safe-area-inset-right, 0px)
+  );
   --rule: 1.5px solid var(--ink);
   --week-height: 44px;
 
@@ -2328,13 +2333,6 @@ th {
   }
 }
 
-/* Telas de 320 px: o link do código continua na ficha do projeto. */
-@media (max-width: 370px) {
-  .topbar-code {
-    display: none;
-  }
-}
-
 .own-try {
   margin-top: 12px;
   padding: 8px 14px;
@@ -2358,4 +2356,139 @@ th {
 
 .own-field:has([type="datetime-local"]) {
   grid-column: span 2;
+}
+
+.topbar-nav-code {
+  display: none;
+}
+
+/* Celular e tablet */
+
+@media (max-width: 800px) {
+  .topbar {
+    position: static;
+    flex-wrap: wrap;
+    gap: 0 14px;
+  }
+
+  .topbar-lang {
+    gap: 4px;
+    margin-left: auto;
+  }
+
+  .topbar-code {
+    display: none;
+  }
+
+  .topbar-nav-code {
+    display: block;
+    margin-left: auto;
+  }
+
+  .topbar-nav {
+    display: flex;
+    flex-basis: calc(100% + 2 * var(--gutter));
+    order: 1;
+    gap: 0 18px;
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 0 var(--gutter);
+    border-top: 1px solid var(--night-hair);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 370px) {
+  .topbar-nav {
+    gap: 0 13px;
+    font-size: 13px;
+  }
+
+  /* Uma data inteira não cabe em meia tela. */
+  .own-fields,
+  .brief-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .own-field:has([type="datetime-local"]) {
+    grid-column: auto;
+  }
+
+  .field {
+    border-left: 0;
+  }
+
+  .field:nth-child(2) {
+    border-top: 1px solid var(--hair);
+  }
+}
+
+/* Deitado sobra pouca altura: o topo rola junto com a página. */
+@media (max-height: 500px) {
+  .topbar {
+    position: static;
+  }
+}
+
+@media (pointer: coarse) {
+  .controls button,
+  .examples button,
+  .file button,
+  .own-example button,
+  .own-table button,
+  .own-try,
+  .own-submit .primary {
+    min-height: 44px;
+  }
+
+  .topbar-lang button {
+    min-width: 26px;
+    min-height: 44px;
+  }
+
+  .readings summary,
+  .foot a,
+  .sheet dd a,
+  .own-search a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .readings summary {
+    display: list-item;
+    padding: 12px 0;
+  }
+
+  .part li > a {
+    display: inline-block;
+    padding: 11px 0;
+  }
+
+  /* Abaixo de 16 px o Safari do iPhone aproxima a tela ao tocar no campo. */
+  .field input,
+  .field select,
+  .trial textarea {
+    min-height: 40px;
+    font-size: 16px;
+  }
+
+  .target-handle::after {
+    content: "";
+    position: absolute;
+    inset: -13px -10px -13px 0;
+  }
+}
+
+/* O campo de data do iPhone tem largura e alinhamento próprios. */
+@supports (-webkit-touch-callout: none) {
+  input[type="date"],
+  input[type="datetime-local"] {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  ::-webkit-date-and-time-value {
+    text-align: left;
+  }
 }
