@@ -1,6 +1,6 @@
 [project]
 name = "flights"
-version = "2.2.0"
+version = "2.2.1"
 description = "Agente que vigia tarifas aéreas e só avisa quando o preço pede decisão."
 readme = "README.md"
 license-files = ["LICENSE", "TERCEIROS.md"]

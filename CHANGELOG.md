@@ -1,5 +1,9 @@
 # Mudanças
 
+## 2.2.1, 30 de dezembro de 2026
+
+- Símbolo final do autor, "Duas peças", no rodapé, no ícone da guia e na imagem de compartilhamento.
+
 ## 2.2.0, 29 de dezembro de 2026
 
 O FlightS passa a servir para a viagem de quem acessa.
